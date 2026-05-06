@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>Corporate Finance Online Test</title>
+<style>
+  :root { --bg:#0f172a; --card:#ffffff; --ink:#0f172a; --muted:#64748b; --accent:#2563eb; --ok:#15803d; --bad:#b91c1c; --soft:#e2e8f0; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Inter,Arial,sans-serif; background:linear-gradient(180deg,#eff6ff,#f8fafc); color:var(--ink); }
+  .wrap { max-width:980px; margin:0 auto; padding:32px 20px 80px; }
+  .hero { background:linear-gradient(135deg,#0f172a,#2563eb); color:white; padding:28px; border-radius:24px; box-shadow:0 20px 50px rgba(37,99,235,.20); }
+  .hero h1 { margin:0 0 8px; font-size:2rem; }
+  .hero p { margin:8px 0; opacity:.95; line-height:1.5; }
+  .toolbar { display:flex; flex-wrap:wrap; gap:12px; margin:20px 0 28px; }
+  button { border:none; border-radius:14px; padding:12px 16px; font-weight:700; cursor:pointer; }
+  .primary { background:var(--accent); color:white; }
+  .secondary { background:white; color:var(--ink); border:1px solid #cbd5e1; }
+  .scorebox { margin-left:auto; background:white; color:var(--ink); padding:12px 16px; border-radius:14px; border:1px solid #cbd5e1; min-width:220px; }
+  .section-header { margin:28px 0 14px; display:flex; justify-content:space-between; align-items:end; gap:10px; }
+  .section-header h2 { margin:0; font-size:1.15rem; }
+  .section-header p { margin:0; color:var(--muted); }
+  .question-card { background:var(--card); border:1px solid #dbeafe; border-radius:20px; padding:18px; margin:14px 0; box-shadow:0 6px 20px rgba(15,23,42,.05); }
+  .q-meta { color:var(--muted); font-size:.92rem; margin-bottom:8px; }
+  .q-stem { font-weight:700; line-height:1.5; margin-bottom:14px; }
+  .options { display:grid; gap:10px; }
+  .option { display:block; border:1px solid var(--soft); border-radius:14px; padding:12px 14px; transition:.15s; cursor:pointer; background:#fff; }
+  .option:hover { border-color:#93c5fd; background:#f8fbff; }
+  .option input { margin-right:10px; }
+  .feedback, .explanation { margin-top:12px; padding:12px 14px; border-radius:14px; line-height:1.5; }
+  .feedback.correct { background:#ecfdf5; color:var(--ok); border:1px solid #bbf7d0; }
+  .feedback.incorrect { background:#fef2f2; color:var(--bad); border:1px solid #fecaca; }
+  .explanation { background:#f8fafc; color:#334155; border:1px solid #e2e8f0; }
+  .hidden { display:none; }
+  .footer-note { color:var(--muted); margin-top:28px; font-size:.95rem; }
+  @media (max-width: 720px) { .scorebox { margin-left:0; width:100%; } .hero h1 { font-size:1.6rem; } }
+</style>
+</head>
+<body>
+<div class='wrap'>
+  <div class='hero'>
+    <h1>Corporate Finance Online Test</h1>
+    <p>Converted from your uploaded PDF into a self-contained online practice exam.</p>
+    <p><strong>Total questions:</strong> 113 • <strong>Sections:</strong> 3</p>
+  </div>
+  <div class='toolbar'>
+    <button class='primary' onclick='submitQuiz()'>Submit & Grade</button>
+    <button class='secondary' onclick='resetQuiz()'>Reset Answers</button>
+    <button class='secondary' onclick='toggleExplanations()'>Toggle Explanations</button>
+    <div class='scorebox' id='scorebox'>Not graded yet</div>
+  </div>
+  <div class='section-header'><h2>Test Bank - Meeting (4): Corporate Payout Policy and Value</h2><p>40 questions</p></div>
+        <div class='question-card' data-correct='A' id='q1'>
+          <div class='q-meta'>Question 1 • Original #1</div>
+          <div class='q-stem'>__________ are payouts of earnings, in the form of cash or stock, that are made to a firm’s owners.</div>
+          <div class='options'><label class='option'><input type='radio' name='q1' value='A'><span><strong>A.</strong> Dividends</span></label><label class='option'><input type='radio' name='q1' value='B'><span><strong>B.</strong> Distributions</span></label><label class='option'><input type='radio' name='q1' value='C'><span><strong>C.</strong> Share repurchases</span></label><label class='option'><input type='radio' name='q1' value='D'><span><strong>D.</strong> Payments-in-kind</span></label><label class='option'><input type='radio' name='q1' value='E'><span><strong>E.</strong> Stock splits</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q2'>
+          <div class='q-meta'>Question 2 • Original #2</div>
+          <div class='q-stem'>A(n) __________ is a cash payment made by a firm to its owners in the normal course of business.</div>
+          <div class='options'><label class='option'><input type='radio' name='q2' value='A'><span><strong>A.</strong> share repurchase</span></label><label class='option'><input type='radio' name='q2' value='B'><span><strong>B.</strong> liquidating dividend</span></label><label class='option'><input type='radio' name='q2' value='C'><span><strong>C.</strong> regular cash dividend</span></label><label class='option'><input type='radio' name='q2' value='D'><span><strong>D.</strong> special dividend</span></label><label class='option'><input type='radio' name='q2' value='E'><span><strong>E.</strong> extra cash dividend</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='A' id='q3'>
+          <div class='q-meta'>Question 3 • Original #3</div>
+          <div class='q-stem'>Assume a firm sells off some of its long-term assets and distributes the proceeds to its owners. The cash payment to the owners is called a(n)</div>
+          <div class='options'><label class='option'><input type='radio' name='q3' value='A'><span><strong>A.</strong> liquidating dividend.</span></label><label class='option'><input type='radio' name='q3' value='B'><span><strong>B.</strong> regular cash dividend.</span></label><label class='option'><input type='radio' name='q3' value='C'><span><strong>C.</strong> special dividend.</span></label><label class='option'><input type='radio' name='q3' value='D'><span><strong>D.</strong> extra cash dividend.</span></label><label class='option'><input type='radio' name='q3' value='E'><span><strong>E.</strong> share repurchase.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='A' id='q4'>
+          <div class='q-meta'>Question 4 • Original #4</div>
+          <div class='q-stem'>Assume a firm made a payment to its owners in the form of new shares of stock. The transaction is called a(n) __________ dividend.</div>
+          <div class='options'><label class='option'><input type='radio' name='q4' value='A'><span><strong>A.</strong> stock</span></label><label class='option'><input type='radio' name='q4' value='B'><span><strong>B.</strong> normal</span></label><label class='option'><input type='radio' name='q4' value='C'><span><strong>C.</strong> special</span></label><label class='option'><input type='radio' name='q4' value='D'><span><strong>D.</strong> extra</span></label><label class='option'><input type='radio' name='q4' value='E'><span><strong>E.</strong> liquidating</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='E' id='q5'>
+          <div class='q-meta'>Question 5 • Original #5</div>
+          <div class='q-stem'>A(n) __________ is simultaneously a cash payment shareholders, an alternative to cash dividends, and a method used to pay a firm’s earnings to shareholders.</div>
+          <div class='options'><label class='option'><input type='radio' name='q5' value='A'><span><strong>A.</strong> merger</span></label><label class='option'><input type='radio' name='q5' value='B'><span><strong>B.</strong> acquisition</span></label><label class='option'><input type='radio' name='q5' value='C'><span><strong>C.</strong> payment-in-kind</span></label><label class='option'><input type='radio' name='q5' value='D'><span><strong>D.</strong> stock split</span></label><label class='option'><input type='radio' name='q5' value='E'><span><strong>E.</strong> stock repurchase</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q6'>
+          <div class='q-meta'>Question 6 • Original #6</div>
+          <div class='q-stem'>The last date on which an investor could purchase shares of stock and still receive the dividend is the date __________ business day(s) prior to the date of record.</div>
+          <div class='options'><label class='option'><input type='radio' name='q6' value='A'><span><strong>A.</strong> zero</span></label><label class='option'><input type='radio' name='q6' value='B'><span><strong>B.</strong> one</span></label><label class='option'><input type='radio' name='q6' value='C'><span><strong>C.</strong> two</span></label><label class='option'><input type='radio' name='q6' value='D'><span><strong>D.</strong> five</span></label><label class='option'><input type='radio' name='q6' value='E'><span><strong>E.</strong> seven</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='D' id='q7'>
+          <div class='q-meta'>Question 7 • Original #7</div>
+          <div class='q-stem'>Tasneem purchased 100 shares of Bentwood stock on June 7th. Andre purchased 100 shares of Bentwood stock on Monday, July 9th. Bentwood declared a dividend on June 20th to shareholders of record on July 13th that is payable on August 1st. Which one of the following statements concerning the dividend paid on August 1st is correct given this information?</div>
+          <div class='options'><label class='option'><input type='radio' name='q7' value='A'><span><strong>A.</strong> Neither Tasneem nor Andre are entitled to the dividend.</span></label><label class='option'><input type='radio' name='q7' value='B'><span><strong>B.</strong> Tasneem is entitled to the dividend but Andre is not.</span></label><label class='option'><input type='radio' name='q7' value='C'><span><strong>C.</strong> Andre is entitled to the dividend but Tasneem is not.</span></label><label class='option'><input type='radio' name='q7' value='D'><span><strong>D.</strong> Both Andre and Tasneem are entitled to the dividend.</span></label><label class='option'><input type='radio' name='q7' value='E'><span><strong>E.</strong> Both Andre and Tasneem are each entitled to one-half of the dividend amount.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='B' id='q8'>
+          <div class='q-meta'>Question 8 • Original #8</div>
+          <div class='q-stem'>Ignoring taxes and all else held constant, on the __________, the market value of a stock should decrease by the amount of the dividend.</div>
+          <div class='options'><label class='option'><input type='radio' name='q8' value='A'><span><strong>A.</strong> dividend declaration date</span></label><label class='option'><input type='radio' name='q8' value='B'><span><strong>B.</strong> ex-dividend date</span></label><label class='option'><input type='radio' name='q8' value='C'><span><strong>C.</strong> date of record</span></label><label class='option'><input type='radio' name='q8' value='D'><span><strong>D.</strong> date of payment</span></label><label class='option'><input type='radio' name='q8' value='E'><span><strong>E.</strong> day after the date of payment</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='E' id='q9'>
+          <div class='q-meta'>Question 9 • Original #9</div>
+          <div class='q-stem'>The __________ equals the annual dividend per share stated as a percentage of the annual earnings per share.</div>
+          <div class='options'><label class='option'><input type='radio' name='q9' value='A'><span><strong>A.</strong> dividend yield</span></label><label class='option'><input type='radio' name='q9' value='B'><span><strong>B.</strong> dividend per share</span></label><label class='option'><input type='radio' name='q9' value='C'><span><strong>C.</strong> annual yield</span></label><label class='option'><input type='radio' name='q9' value='D'><span><strong>D.</strong> dividend rate</span></label><label class='option'><input type='radio' name='q9' value='E'><span><strong>E.</strong> dividend payout ratio</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='E' id='q10'>
+          <div class='q-meta'>Question 10 • Original #10</div>
+          <div class='q-stem'>On the __________ date, the board of directors passes a resolution authorizing payment of a dividend to the shareholders.</div>
+          <div class='options'><label class='option'><input type='radio' name='q10' value='A'><span><strong>A.</strong> ex-rights</span></label><label class='option'><input type='radio' name='q10' value='B'><span><strong>B.</strong> ex-dividend</span></label><label class='option'><input type='radio' name='q10' value='C'><span><strong>C.</strong> record</span></label><label class='option'><input type='radio' name='q10' value='D'><span><strong>D.</strong> payment</span></label><label class='option'><input type='radio' name='q10' value='E'><span><strong>E.</strong> declaration</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='B' id='q11'>
+          <div class='q-meta'>Question 11 • Original #11</div>
+          <div class='q-stem'>Before the __________ date, a purchaser of stock is entitled to receive a declared dividend, but on or after that date they cannot.</div>
+          <div class='options'><label class='option'><input type='radio' name='q11' value='A'><span><strong>A.</strong> ex-rights</span></label><label class='option'><input type='radio' name='q11' value='B'><span><strong>B.</strong> ex-dividend</span></label><label class='option'><input type='radio' name='q11' value='C'><span><strong>C.</strong> record</span></label><label class='option'><input type='radio' name='q11' value='D'><span><strong>D.</strong> payment</span></label><label class='option'><input type='radio' name='q11' value='E'><span><strong>E.</strong> declaration</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q12'>
+          <div class='q-meta'>Question 12 • Original #12</div>
+          <div class='q-stem'>A stockholder must be registered on the firm’s list as having share ownership by the __________ in order to receive a declared dividend.</div>
+          <div class='options'><label class='option'><input type='radio' name='q12' value='A'><span><strong>A.</strong> ex-rights date</span></label><label class='option'><input type='radio' name='q12' value='B'><span><strong>B.</strong> ex-dividend date</span></label><label class='option'><input type='radio' name='q12' value='C'><span><strong>C.</strong> date of record</span></label><label class='option'><input type='radio' name='q12' value='D'><span><strong>D.</strong> date of payment</span></label><label class='option'><input type='radio' name='q12' value='E'><span><strong>E.</strong> declaration date</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='D' id='q13'>
+          <div class='q-meta'>Question 13 • Original #13</div>
+          <div class='q-stem'>The date on which a firm actually distributes a declared dividend is called the:</div>
+          <div class='options'><label class='option'><input type='radio' name='q13' value='A'><span><strong>A.</strong> ex-rights date.</span></label><label class='option'><input type='radio' name='q13' value='B'><span><strong>B.</strong> ex-dividend date.</span></label><label class='option'><input type='radio' name='q13' value='C'><span><strong>C.</strong> date of record.</span></label><label class='option'><input type='radio' name='q13' value='D'><span><strong>D.</strong> date of payment.</span></label><label class='option'><input type='radio' name='q13' value='E'><span><strong>E.</strong> declaration date.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='D' id='q14'>
+          <div class='q-meta'>Question 14 • Original #14</div>
+          <div class='q-stem'>Which one of the following choices reports dividend events in the correct chronological order, from earliest to latest?</div>
+          <div class='options'><label class='option'><input type='radio' name='q14' value='A'><span><strong>A.</strong> Date of record, declaration date, ex-dividend date</span></label><label class='option'><input type='radio' name='q14' value='B'><span><strong>B.</strong> Date of record, ex-dividend date, declaration date</span></label><label class='option'><input type='radio' name='q14' value='C'><span><strong>C.</strong> Declaration date, date of record, ex-dividend date</span></label><label class='option'><input type='radio' name='q14' value='D'><span><strong>D.</strong> Declaration date, ex-dividend date, date of record</span></label><label class='option'><input type='radio' name='q14' value='E'><span><strong>E.</strong> Ex-dividend date, date of record, declaration date</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='E' id='q15'>
+          <div class='q-meta'>Question 15 • Original #15</div>
+          <div class='q-stem'>The ability of shareholders to undo the dividend policy of a firm and create an alternative dividend payment policy by reinvesting dividends or selling shares of stock is referred to as:</div>
+          <div class='options'><label class='option'><input type='radio' name='q15' value='A'><span><strong>A.</strong> the perfect foresight model.</span></label><label class='option'><input type='radio' name='q15' value='B'><span><strong>B.</strong> MM Proposition I.</span></label><label class='option'><input type='radio' name='q15' value='C'><span><strong>C.</strong> capital structure irrelevancy.</span></label><label class='option'><input type='radio' name='q15' value='D'><span><strong>D.</strong> homemade leverage.</span></label><label class='option'><input type='radio' name='q15' value='E'><span><strong>E.</strong> homemade dividends.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='E' id='q16'>
+          <div class='q-meta'>Question 16 • Original #16</div>
+          <div class='q-stem'>Which one of the following statements is true?</div>
+          <div class='options'><label class='option'><input type='radio' name='q16' value='A'><span><strong>A.</strong> Dividends are irrelevant.</span></label><label class='option'><input type='radio' name='q16' value='B'><span><strong>B.</strong> Shareholders are unable to personally adjust the dividend policy set by a firm.</span></label><label class='option'><input type='radio' name='q16' value='C'><span><strong>C.</strong> According to Miller and Modigliani, a firm should alter its investment policy whenever a change is made in its dividend policy.</span></label><label class='option'><input type='radio' name='q16' value='D'><span><strong>D.</strong> Dividend policy is relevant.</span></label><label class='option'><input type='radio' name='q16' value='E'><span><strong>E.</strong> Firms should never give up a positive NPV project to increase a dividend.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='D' id='q17'>
+          <div class='q-meta'>Question 17 • Original #17</div>
+          <div class='q-stem'>A firm has announced that it is willing to repurchase a number of shares at various prices. Shareholders can indicate how many shares they are willing to sell at each of the various prices. This process is called a:</div>
+          <div class='options'><label class='option'><input type='radio' name='q17' value='A'><span><strong>A.</strong> homemade dividend.</span></label><label class='option'><input type='radio' name='q17' value='B'><span><strong>B.</strong> tender offer.</span></label><label class='option'><input type='radio' name='q17' value='C'><span><strong>C.</strong> free market sale.</span></label><label class='option'><input type='radio' name='q17' value='D'><span><strong>D.</strong> Dutch auction.</span></label><label class='option'><input type='radio' name='q17' value='E'><span><strong>E.</strong> targeted repurchase.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='B' id='q18'>
+          <div class='q-meta'>Question 18 • Original #18</div>
+          <div class='q-stem'>A firm can repurchase its shares in all the following ways except through:</div>
+          <div class='options'><label class='option'><input type='radio' name='q18' value='A'><span><strong>A.</strong> a tender offer.</span></label><label class='option'><input type='radio' name='q18' value='B'><span><strong>B.</strong> a reverse stock split.</span></label><label class='option'><input type='radio' name='q18' value='C'><span><strong>C.</strong> a targeted repurchase.</span></label><label class='option'><input type='radio' name='q18' value='D'><span><strong>D.</strong> open market purchases.</span></label><label class='option'><input type='radio' name='q18' value='E'><span><strong>E.</strong> a Dutch auction.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='A' id='q19'>
+          <div class='q-meta'>Question 19 • Original #19</div>
+          <div class='q-stem'>Ignore commissions, taxes, and other imperfections. If a firm substitutes a repurchase for a cash dividend, the primary difference will be an increase in the:</div>
+          <div class='options'><label class='option'><input type='radio' name='q19' value='A'><span><strong>A.</strong> earnings per share.</span></label><label class='option'><input type='radio' name='q19' value='B'><span><strong>B.</strong> total value received by each investor.</span></label><label class='option'><input type='radio' name='q19' value='C'><span><strong>C.</strong> total earnings of the firm.</span></label><label class='option'><input type='radio' name='q19' value='D'><span><strong>D.</strong> excess cash reserves of the firm.</span></label><label class='option'><input type='radio' name='q19' value='E'><span><strong>E.</strong> number of shares outstanding.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='E' id='q20'>
+          <div class='q-meta'>Question 20 • Original #20</div>
+          <div class='q-stem'>Which one of the following is not a reason why firms choose repurchases rather than dividends?</div>
+          <div class='options'><label class='option'><input type='radio' name='q20' value='A'><span><strong>A.</strong> provide flexibility to the firm</span></label><label class='option'><input type='radio' name='q20' value='B'><span><strong>B.</strong> increase the value of existing stock options</span></label><label class='option'><input type='radio' name='q20' value='C'><span><strong>C.</strong> provide shareholders with a tax advantage</span></label><label class='option'><input type='radio' name='q20' value='D'><span><strong>D.</strong> offset dilution</span></label><label class='option'><input type='radio' name='q20' value='E'><span><strong>E.</strong> conserve cash</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='A' id='q21'>
+          <div class='q-meta'>Question 21 • Original #21</div>
+          <div class='q-stem'>Assume personal tax rates are lower than corporate tax rates. From a tax-paying shareholder’s point of view, after the firm has funded all positive net present value projects, how should the firm spend its excess cash?</div>
+          <div class='options'><label class='option'><input type='radio' name='q21' value='A'><span><strong>A.</strong> Repurchase shares</span></label><label class='option'><input type='radio' name='q21' value='B'><span><strong>B.</strong> Acquire another firm</span></label><label class='option'><input type='radio' name='q21' value='C'><span><strong>C.</strong> Purchase financial assets</span></label><label class='option'><input type='radio' name='q21' value='D'><span><strong>D.</strong> Increase cash dividends</span></label><label class='option'><input type='radio' name='q21' value='E'><span><strong>E.</strong> Increase executive compensation</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='B' id='q22'>
+          <div class='q-meta'>Question 22 • Original #22</div>
+          <div class='q-stem'>From a tax-paying investor’s point of view, a stock repurchase:</div>
+          <div class='options'><label class='option'><input type='radio' name='q22' value='A'><span><strong>A.</strong> is equivalent to a cash dividend if the stock is held for more than one year.</span></label><label class='option'><input type='radio' name='q22' value='B'><span><strong>B.</strong> is more desirable than a cash dividend if the stock is held for more than one year.</span></label><label class='option'><input type='radio' name='q22' value='C'><span><strong>C.</strong> has the same tax effects as a cash dividend.</span></label><label class='option'><input type='radio' name='q22' value='D'><span><strong>D.</strong> is more highly taxed than a cash dividend.</span></label><label class='option'><input type='radio' name='q22' value='E'><span><strong>E.</strong> creates a tax liability even if the investor does not sell any of the shares he owns.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='A' id='q23'>
+          <div class='q-meta'>Question 23 • Original #23</div>
+          <div class='q-stem'>The market’s reaction to the announcement of a change in the firm’s dividend payout is referred to as:</div>
+          <div class='options'><label class='option'><input type='radio' name='q23' value='A'><span><strong>A.</strong> the information content effect.</span></label><label class='option'><input type='radio' name='q23' value='B'><span><strong>B.</strong> the clientele effect.</span></label><label class='option'><input type='radio' name='q23' value='C'><span><strong>C.</strong> the efficient markets hypothesis.</span></label><label class='option'><input type='radio' name='q23' value='D'><span><strong>D.</strong> MM Proposition I.</span></label><label class='option'><input type='radio' name='q23' value='E'><span><strong>E.</strong> MM Proposition II.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='E' id='q24'>
+          <div class='q-meta'>Question 24 • Original #24</div>
+          <div class='q-stem'>Which one of the following is cited as an argument favoring a high dividend payout?</div>
+          <div class='options'><label class='option'><input type='radio' name='q24' value='A'><span><strong>A.</strong> Flotation costs involved with a new securities issue</span></label><label class='option'><input type='radio' name='q24' value='B'><span><strong>B.</strong> High personal tax rates relative to corporate rates</span></label><label class='option'><input type='radio' name='q24' value='C'><span><strong>C.</strong> Desire to maintain constant dividends over time</span></label><label class='option'><input type='radio' name='q24' value='D'><span><strong>D.</strong> Restrictive covenant on dividend payouts contained in a bond indenture agreement</span></label><label class='option'><input type='radio' name='q24' value='E'><span><strong>E.</strong> Agency costs related to excess cash reserves</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q25'>
+          <div class='q-meta'>Question 25 • Original #25</div>
+          <div class='q-stem'>The information content of a dividend increase generally signals that:</div>
+          <div class='options'><label class='option'><input type='radio' name='q25' value='A'><span><strong>A.</strong> the firm has a one-time surplus of cash.</span></label><label class='option'><input type='radio' name='q25' value='B'><span><strong>B.</strong> the firm has several net present value projects to pursue.</span></label><label class='option'><input type='radio' name='q25' value='C'><span><strong>C.</strong> management believes the future earnings of the firm will be strong.</span></label><label class='option'><input type='radio' name='q25' value='D'><span><strong>D.</strong> the firm has more cash than it needs due to sales declines.</span></label><label class='option'><input type='radio' name='q25' value='E'><span><strong>E.</strong> future dividends will be lower.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='B' id='q26'>
+          <div class='q-meta'>Question 26 • Original #26</div>
+          <div class='q-stem'>The information content effect implies that stock prices will rise when dividends are increased provided that the dividend increase:</div>
+          <div class='options'><label class='option'><input type='radio' name='q26' value='A'><span><strong>A.</strong> is denoted as a one-time event.</span></label><label class='option'><input type='radio' name='q26' value='B'><span><strong>B.</strong> causes stockholders to increase their expectations of future cash flows.</span></label><label class='option'><input type='radio' name='q26' value='C'><span><strong>C.</strong> is greater than the average historical dividend increase.</span></label><label class='option'><input type='radio' name='q26' value='D'><span><strong>D.</strong> is substantial in both dollar amount and percentage terms.</span></label><label class='option'><input type='radio' name='q26' value='E'><span><strong>E.</strong> is combined with a stock repurchase.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='B' id='q27'>
+          <div class='q-meta'>Question 27 • Original #27</div>
+          <div class='q-stem'>The __________ refers to the observed empirical fact that stocks attract particular investors based on the firm’s dividend policy and the resulting tax impact on those investors.</div>
+          <div class='options'><label class='option'><input type='radio' name='q27' value='A'><span><strong>A.</strong> information content effect</span></label><label class='option'><input type='radio' name='q27' value='B'><span><strong>B.</strong> clientele effect</span></label><label class='option'><input type='radio' name='q27' value='C'><span><strong>C.</strong> efficient markets hypothesis</span></label><label class='option'><input type='radio' name='q27' value='D'><span><strong>D.</strong> MM Proposition I</span></label><label class='option'><input type='radio' name='q27' value='E'><span><strong>E.</strong> MM Proposition II</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='E' id='q28'>
+          <div class='q-meta'>Question 28 • Original #28</div>
+          <div class='q-stem'>According to the clientele effect, firms can boost their stock price only:</div>
+          <div class='options'><label class='option'><input type='radio' name='q28' value='A'><span><strong>A.</strong> by increasing the dividend payout ratio.</span></label><label class='option'><input type='radio' name='q28' value='B'><span><strong>B.</strong> by increasing their regular cash dividends.</span></label><label class='option'><input type='radio' name='q28' value='C'><span><strong>C.</strong> by setting their dividend to the level expected by the highest-dividend-receiving satisfied clientele group.</span></label><label class='option'><input type='radio' name='q28' value='D'><span><strong>D.</strong> by commencing dividend payments if they are a non-dividend-paying firm.</span></label><label class='option'><input type='radio' name='q28' value='E'><span><strong>E.</strong> if an unsatisfied clientele group exists.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='B' id='q29'>
+          <div class='q-meta'>Question 29 • Original #29</div>
+          <div class='q-stem'>Of the following factors, which one is considered to be the primary factor affecting a firm’s dividend payout decision?</div>
+          <div class='options'><label class='option'><input type='radio' name='q29' value='A'><span><strong>A.</strong> Considering the personal taxes of company stockholders</span></label><label class='option'><input type='radio' name='q29' value='B'><span><strong>B.</strong> Maintaining a consistent dividend policy</span></label><label class='option'><input type='radio' name='q29' value='C'><span><strong>C.</strong> Attracting retail investors</span></label><label class='option'><input type='radio' name='q29' value='D'><span><strong>D.</strong> Attracting institutional investors</span></label><label class='option'><input type='radio' name='q29' value='E'><span><strong>E.</strong> Avoiding flotation costs</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q30'>
+          <div class='q-meta'>Question 30 • Original #30</div>
+          <div class='q-stem'>Which one of the following is a negative aspect of paying dividends?</div>
+          <div class='options'><label class='option'><input type='radio' name='q30' value='A'><span><strong>A.</strong> Paying dividends reduces agency costs when excess cash is available to a firm.</span></label><label class='option'><input type='radio' name='q30' value='B'><span><strong>B.</strong> Dividend payments can be used to signal a firm’s optimistic outlook.</span></label><label class='option'><input type='radio' name='q30' value='C'><span><strong>C.</strong> Dividends received are frequently taxed as ordinary income.</span></label><label class='option'><input type='radio' name='q30' value='D'><span><strong>D.</strong> Dividend payments appeal to income-seeking investors.</span></label><label class='option'><input type='radio' name='q30' value='E'><span><strong>E.</strong> Managers can pay dividends to keep cash from bondholders.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='B' id='q31'>
+          <div class='q-meta'>Question 31 • Original #31</div>
+          <div class='q-stem'>When setting dividend policy, financial executives place the greatest importance on which one of the following factors?</div>
+          <div class='options'><label class='option'><input type='radio' name='q31' value='A'><span><strong>A.</strong> Setting a high-dividend payout ratio even when earnings are unstable</span></label><label class='option'><input type='radio' name='q31' value='B'><span><strong>B.</strong> Maintaining a consistent dividend policy</span></label><label class='option'><input type='radio' name='q31' value='C'><span><strong>C.</strong> Increasing current dividends even if those dividends need to be lowered in the near future</span></label><label class='option'><input type='radio' name='q31' value='D'><span><strong>D.</strong> Reducing dividends anytime future earnings are in doubt</span></label><label class='option'><input type='radio' name='q31' value='E'><span><strong>E.</strong> Attracting institutional investors</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='E' id='q32'>
+          <div class='q-meta'>Question 32 • Original #32</div>
+          <div class='q-stem'>Which one of the following actions is a characteristic of a sensible payout policy?</div>
+          <div class='options'><label class='option'><input type='radio' name='q32' value='A'><span><strong>A.</strong> Over the course of time, pay out half of all free cash flows</span></label><label class='option'><input type='radio' name='q32' value='B'><span><strong>B.</strong> Set the current regular dividend consistent with a 100 percent payout ratio</span></label><label class='option'><input type='radio' name='q32' value='C'><span><strong>C.</strong> Increase regular dividends to distribute transitory cash flow increases</span></label><label class='option'><input type='radio' name='q32' value='D'><span><strong>D.</strong> Set the dividends high even if it means acquiring expensive external financing</span></label><label class='option'><input type='radio' name='q32' value='E'><span><strong>E.</strong> Avoid rejecting positive NPV projects to increase dividends or buyback shares</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q33'>
+          <div class='q-meta'>Question 33 • Original #33</div>
+          <div class='q-stem'>A change in dividend policy does not affect the value of a share of stock as long as:</div>
+          <div class='options'><label class='option'><input type='radio' name='q33' value='A'><span><strong>A.</strong> the dividend payout ratio remains constant.</span></label><label class='option'><input type='radio' name='q33' value='B'><span><strong>B.</strong> all future dividends are changed by the same amount.</span></label><label class='option'><input type='radio' name='q33' value='C'><span><strong>C.</strong> all the distributable cash flow is paid out.</span></label><label class='option'><input type='radio' name='q33' value='D'><span><strong>D.</strong> there is an offsetting change in stock repurchases.</span></label><label class='option'><input type='radio' name='q33' value='E'><span><strong>E.</strong> shareholders are given ample warning.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='B' id='q34'>
+          <div class='q-meta'>Question 34 • Original #34</div>
+          <div class='q-stem'>All else equal, a stock dividend will __________ the number of shares outstanding and __________ the value per share.</div>
+          <div class='options'><label class='option'><input type='radio' name='q34' value='A'><span><strong>A.</strong> increase; increase</span></label><label class='option'><input type='radio' name='q34' value='B'><span><strong>B.</strong> increase; decrease</span></label><label class='option'><input type='radio' name='q34' value='C'><span><strong>C.</strong> not change; increase</span></label><label class='option'><input type='radio' name='q34' value='D'><span><strong>D.</strong> decrease; increase</span></label><label class='option'><input type='radio' name='q34' value='E'><span><strong>E.</strong> decrease; decrease</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q35'>
+          <div class='q-meta'>Question 35 • Original #35</div>
+          <div class='q-stem'>A stock split:</div>
+          <div class='options'><label class='option'><input type='radio' name='q35' value='A'><span><strong>A.</strong> increases the total book value of the common stock account.</span></label><label class='option'><input type='radio' name='q35' value='B'><span><strong>B.</strong> decreases the book value of the retained earnings account.</span></label><label class='option'><input type='radio' name='q35' value='C'><span><strong>C.</strong> does not affect the total book value of any of the equity accounts.</span></label><label class='option'><input type='radio' name='q35' value='D'><span><strong>D.</strong> increases the book value of the capital in excess of par account.</span></label><label class='option'><input type='radio' name='q35' value='E'><span><strong>E.</strong> decreases the total owners’ equity on the balance sheet.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='A' id='q36'>
+          <div class='q-meta'>Question 36 • Original #36</div>
+          <div class='q-stem'>Stock splits are often employed in order to:</div>
+          <div class='options'><label class='option'><input type='radio' name='q36' value='A'><span><strong>A.</strong> adjust the market price of a stock such that it falls within a preferred trading range.</span></label><label class='option'><input type='radio' name='q36' value='B'><span><strong>B.</strong> decrease the excess cash held by a firm.</span></label><label class='option'><input type='radio' name='q36' value='C'><span><strong>C.</strong> increase both the number of shares outstanding and the market price per share.</span></label><label class='option'><input type='radio' name='q36' value='D'><span><strong>D.</strong> increase the total equity of a firm.</span></label><label class='option'><input type='radio' name='q36' value='E'><span><strong>E.</strong> adjust the debt-equity ratio such that it falls within a preferred range.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='D' id='q37'>
+          <div class='q-meta'>Question 37 • Original #37</div>
+          <div class='q-stem'>Probably the best argument in favor of a reverse stock split is to:</div>
+          <div class='options'><label class='option'><input type='radio' name='q37' value='A'><span><strong>A.</strong> decrease the liquidity of a stock.</span></label><label class='option'><input type='radio' name='q37' value='B'><span><strong>B.</strong> decrease the market value per share.</span></label><label class='option'><input type='radio' name='q37' value='C'><span><strong>C.</strong> increase the number of stockholders.</span></label><label class='option'><input type='radio' name='q37' value='D'><span><strong>D.</strong> maintain a minimum share price as set by a stock exchange.</span></label><label class='option'><input type='radio' name='q37' value='E'><span><strong>E.</strong> raise additional capital from current stockholders.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='B' id='q38'>
+          <div class='q-meta'>Question 38 • Original #38</div>
+          <div class='q-stem'>A __________ will increase the number of shares outstanding without affecting the book value of any of the owners’ equity account values.</div>
+          <div class='options'><label class='option'><input type='radio' name='q38' value='A'><span><strong>A.</strong> special dividend</span></label><label class='option'><input type='radio' name='q38' value='B'><span><strong>B.</strong> stock split</span></label><label class='option'><input type='radio' name='q38' value='C'><span><strong>C.</strong> share repurchase</span></label><label class='option'><input type='radio' name='q38' value='D'><span><strong>D.</strong> tender offer</span></label><label class='option'><input type='radio' name='q38' value='E'><span><strong>E.</strong> liquidating dividend</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='B' id='q39'>
+          <div class='q-meta'>Question 39 • Original #39</div>
+          <div class='q-stem'>The Cameron Company is paying a dividend of $.76 per share today. There are 180,000 shares outstanding with a par value of $1 per share. As a result of this dividend, the:</div>
+          <div class='options'><label class='option'><input type='radio' name='q39' value='A'><span><strong>A.</strong> retained earnings will decrease by $180,000.</span></label><label class='option'><input type='radio' name='q39' value='B'><span><strong>B.</strong> retained earnings will decrease by $136,800.</span></label><label class='option'><input type='radio' name='q39' value='C'><span><strong>C.</strong> common stock account will decrease by $136,800.</span></label><label class='option'><input type='radio' name='q39' value='D'><span><strong>D.</strong> common stock account will increase by $180,000.</span></label><label class='option'><input type='radio' name='q39' value='E'><span><strong>E.</strong> capital in excess of par value account will decrease by $43,200.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'>Decrease in retained earnings = $.76($180,000) Decrease in retained earnings = $136,800</div>
+        </div>
+        
+        <div class='question-card' data-correct='E' id='q40'>
+          <div class='q-meta'>Question 40 • Original #40</div>
+          <div class='q-stem'>Share repurchases:</div>
+          <div class='options'><label class='option'><input type='radio' name='q40' value='A'><span><strong>A.</strong> reduce a firm’s demand for external financing.</span></label><label class='option'><input type='radio' name='q40' value='B'><span><strong>B.</strong> offer less of a tax advantage to shareholders than do cash dividends.</span></label><label class='option'><input type='radio' name='q40' value='C'><span><strong>C.</strong> tend to increase agency costs.</span></label><label class='option'><input type='radio' name='q40' value='D'><span><strong>D.</strong> are always positive net present value investments.</span></label><label class='option'><input type='radio' name='q40' value='E'><span><strong>E.</strong> can be difficult to verify.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        <div class='section-header'><h2>Test Bank – Meeting (5) - Strategic Corporate Restructuring</h2><p>39 questions</p></div>
+        <div class='question-card' data-correct='B' id='q41'>
+          <div class='q-meta'>Question 41 • Original #1</div>
+          <div class='q-stem'>One company wishes to acquire another. Which one of the following events does not require a formal vote by the shareholders of the acquired firm?</div>
+          <div class='options'><label class='option'><input type='radio' name='q41' value='A'><span><strong>A.</strong> A merger</span></label><label class='option'><input type='radio' name='q41' value='B'><span><strong>B.</strong> An acquisition of stock</span></label><label class='option'><input type='radio' name='q41' value='C'><span><strong>C.</strong> A horizontal acquisition of assets</span></label><label class='option'><input type='radio' name='q41' value='D'><span><strong>D.</strong> A consolidation</span></label><label class='option'><input type='radio' name='q41' value='E'><span><strong>E.</strong> A vertical acquisition of assets</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='D' id='q42'>
+          <div class='q-meta'>Question 42 • Original #2</div>
+          <div class='q-stem'>Firm A and Firm B join to create Firm AB. This is an example of a(n):</div>
+          <div class='options'><label class='option'><input type='radio' name='q42' value='A'><span><strong>A.</strong> tender offer.</span></label><label class='option'><input type='radio' name='q42' value='B'><span><strong>B.</strong> acquisition of assets.</span></label><label class='option'><input type='radio' name='q42' value='C'><span><strong>C.</strong> acquisition of stock.</span></label><label class='option'><input type='radio' name='q42' value='D'><span><strong>D.</strong> consolidation.</span></label><label class='option'><input type='radio' name='q42' value='E'><span><strong>E.</strong> merger.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='A' id='q43'>
+          <div class='q-meta'>Question 43 • Original #3</div>
+          <div class='q-stem'>Suppose Walmart and Target were to merge. Ignoring potential antitrust problems, this merger would be classified as a(n):</div>
+          <div class='options'><label class='option'><input type='radio' name='q43' value='A'><span><strong>A.</strong> horizontal merger.</span></label><label class='option'><input type='radio' name='q43' value='B'><span><strong>B.</strong> vertical merger.</span></label><label class='option'><input type='radio' name='q43' value='C'><span><strong>C.</strong> conglomerate merger.</span></label><label class='option'><input type='radio' name='q43' value='D'><span><strong>D.</strong> tax inversion merger.</span></label><label class='option'><input type='radio' name='q43' value='E'><span><strong>E.</strong> equity carve-out merger.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='D' id='q44'>
+          <div class='q-meta'>Question 44 • Original #4</div>
+          <div class='q-stem'>Suppose that General Motors makes an offer to acquire General Mills. Ignoring potential antitrust problems, this merger would be classified as a(n):</div>
+          <div class='options'><label class='option'><input type='radio' name='q44' value='A'><span><strong>A.</strong> monopolistic merger.</span></label><label class='option'><input type='radio' name='q44' value='B'><span><strong>B.</strong> horizontal merger.</span></label><label class='option'><input type='radio' name='q44' value='C'><span><strong>C.</strong> vertical merger.</span></label><label class='option'><input type='radio' name='q44' value='D'><span><strong>D.</strong> conglomerate merger.</span></label><label class='option'><input type='radio' name='q44' value='E'><span><strong>E.</strong> equity carve-out merger.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='B' id='q45'>
+          <div class='q-meta'>Question 45 • Original #5</div>
+          <div class='q-stem'>Suppose that Apple acquired a manufacturer of microcrystal screen protectors. This merger would be classified as a:</div>
+          <div class='options'><label class='option'><input type='radio' name='q45' value='A'><span><strong>A.</strong> monopolistic merger.</span></label><label class='option'><input type='radio' name='q45' value='B'><span><strong>B.</strong> vertical merger.</span></label><label class='option'><input type='radio' name='q45' value='C'><span><strong>C.</strong> conglomerate merger.</span></label><label class='option'><input type='radio' name='q45' value='D'><span><strong>D.</strong> horizontal merger.</span></label><label class='option'><input type='radio' name='q45' value='E'><span><strong>E.</strong> spin-off.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q46'>
+          <div class='q-meta'>Question 46 • Original #6</div>
+          <div class='q-stem'>If All-Star Fuel, a chain of gasoline stations, acquires Mid-States Refining, a refiner of oil products, the transaction would be an example of a:</div>
+          <div class='options'><label class='option'><input type='radio' name='q46' value='A'><span><strong>A.</strong> conglomerate acquisition.</span></label><label class='option'><input type='radio' name='q46' value='B'><span><strong>B.</strong> white knight.</span></label><label class='option'><input type='radio' name='q46' value='C'><span><strong>C.</strong> vertical acquisition.</span></label><label class='option'><input type='radio' name='q46' value='D'><span><strong>D.</strong> going-private transaction.</span></label><label class='option'><input type='radio' name='q46' value='E'><span><strong>E.</strong> horizontal acquisition.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='D' id='q47'>
+          <div class='q-meta'>Question 47 • Original #7</div>
+          <div class='q-stem'>A(n) __________ occurs when the officers of a firm purchase all the equity shares, and the shares of the firm are delisted and are no longer publicly available.</div>
+          <div class='options'><label class='option'><input type='radio' name='q47' value='A'><span><strong>A.</strong> consolidation</span></label><label class='option'><input type='radio' name='q47' value='B'><span><strong>B.</strong> vertical acquisition</span></label><label class='option'><input type='radio' name='q47' value='C'><span><strong>C.</strong> proxy contest</span></label><label class='option'><input type='radio' name='q47' value='D'><span><strong>D.</strong> going-private transaction</span></label><label class='option'><input type='radio' name='q47' value='E'><span><strong>E.</strong> equity carve-out</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q48'>
+          <div class='q-meta'>Question 48 • Original #8</div>
+          <div class='q-stem'>A(n) __________ occurs when all publicly owned stock in a firm is replaced with 100 percent equity ownership by a private group.</div>
+          <div class='options'><label class='option'><input type='radio' name='q48' value='A'><span><strong>A.</strong> tender offer</span></label><label class='option'><input type='radio' name='q48' value='B'><span><strong>B.</strong> proxy contest</span></label><label class='option'><input type='radio' name='q48' value='C'><span><strong>C.</strong> going-private transaction</span></label><label class='option'><input type='radio' name='q48' value='D'><span><strong>D.</strong> acquisition</span></label><label class='option'><input type='radio' name='q48' value='E'><span><strong>E.</strong> consolidation</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='A' id='q49'>
+          <div class='q-meta'>Question 49 • Original #9</div>
+          <div class='q-stem'>The complete absorption of one company by another, wherein the acquiring firm retains its identity and the acquired firm ceases to exist as a separate entity, is called a:</div>
+          <div class='options'><label class='option'><input type='radio' name='q49' value='A'><span><strong>A.</strong> merger.</span></label><label class='option'><input type='radio' name='q49' value='B'><span><strong>B.</strong> consolidation.</span></label><label class='option'><input type='radio' name='q49' value='C'><span><strong>C.</strong> tender offer.</span></label><label class='option'><input type='radio' name='q49' value='D'><span><strong>D.</strong> spin-off.</span></label><label class='option'><input type='radio' name='q49' value='E'><span><strong>E.</strong> divestiture.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='B' id='q50'>
+          <div class='q-meta'>Question 50 • Original #10</div>
+          <div class='q-stem'>A merger in which an entirely new firm is created and both the acquired and acquiring firms cease to exist is called a:</div>
+          <div class='options'><label class='option'><input type='radio' name='q50' value='A'><span><strong>A.</strong> divestiture.</span></label><label class='option'><input type='radio' name='q50' value='B'><span><strong>B.</strong> consolidation.</span></label><label class='option'><input type='radio' name='q50' value='C'><span><strong>C.</strong> tender offer.</span></label><label class='option'><input type='radio' name='q50' value='D'><span><strong>D.</strong> spin-off.</span></label><label class='option'><input type='radio' name='q50' value='E'><span><strong>E.</strong> conglomeration.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q51'>
+          <div class='q-meta'>Question 51 • Original #11</div>
+          <div class='q-stem'>A public offer by one firm to directly buy the shares of another firm is called a:</div>
+          <div class='options'><label class='option'><input type='radio' name='q51' value='A'><span><strong>A.</strong> merger.</span></label><label class='option'><input type='radio' name='q51' value='B'><span><strong>B.</strong> consolidation.</span></label><label class='option'><input type='radio' name='q51' value='C'><span><strong>C.</strong> tender offer.</span></label><label class='option'><input type='radio' name='q51' value='D'><span><strong>D.</strong> spin-off.</span></label><label class='option'><input type='radio' name='q51' value='E'><span><strong>E.</strong> divestiture.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='D' id='q52'>
+          <div class='q-meta'>Question 52 • Original #12</div>
+          <div class='q-stem'>The acquisition of a firm in the same industry as the bidder is called a __________ acquisition.</div>
+          <div class='options'><label class='option'><input type='radio' name='q52' value='A'><span><strong>A.</strong> conglomerate</span></label><label class='option'><input type='radio' name='q52' value='B'><span><strong>B.</strong> forward</span></label><label class='option'><input type='radio' name='q52' value='C'><span><strong>C.</strong> backward</span></label><label class='option'><input type='radio' name='q52' value='D'><span><strong>D.</strong> horizontal</span></label><label class='option'><input type='radio' name='q52' value='E'><span><strong>E.</strong> vertical</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='A' id='q53'>
+          <div class='q-meta'>Question 53 • Original #13</div>
+          <div class='q-stem'>The acquisition of a firm whose business is not related to that of the bidder is called a __________ acquisition.</div>
+          <div class='options'><label class='option'><input type='radio' name='q53' value='A'><span><strong>A.</strong> conglomerate</span></label><label class='option'><input type='radio' name='q53' value='B'><span><strong>B.</strong> forward</span></label><label class='option'><input type='radio' name='q53' value='C'><span><strong>C.</strong> backward</span></label><label class='option'><input type='radio' name='q53' value='D'><span><strong>D.</strong> horizontal</span></label><label class='option'><input type='radio' name='q53' value='E'><span><strong>E.</strong> vertical</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='A' id='q54'>
+          <div class='q-meta'>Question 54 • Original #14</div>
+          <div class='q-stem'>Which one of the following statements concerning mergers and acquisitions is correct?</div>
+          <div class='options'><label class='option'><input type='radio' name='q54' value='A'><span><strong>A.</strong> Generally, two-thirds of the shareholders in each firm must approve a merger.</span></label><label class='option'><input type='radio' name='q54' value='B'><span><strong>B.</strong> Acquisitions always result in at least one firm being dissolved.</span></label><label class='option'><input type='radio' name='q54' value='C'><span><strong>C.</strong> The net present value of an acquisition should have no bearing on whether or not the acquisition occurs.</span></label><label class='option'><input type='radio' name='q54' value='D'><span><strong>D.</strong> Acquisitions of assets are generally quite simple and inexpensive from a legal and accounting perspective.</span></label><label class='option'><input type='radio' name='q54' value='E'><span><strong>E.</strong> At least one-half of the shareholders must vote to approve an acquisition of stock.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='B' id='q55'>
+          <div class='q-meta'>Question 55 • Original #15</div>
+          <div class='q-stem'>In a merger the:</div>
+          <div class='options'><label class='option'><input type='radio' name='q55' value='A'><span><strong>A.</strong> legal status of both the acquiring firm and the target firm is terminated.</span></label><label class='option'><input type='radio' name='q55' value='B'><span><strong>B.</strong> acquiring firm retains its name and legal status.</span></label><label class='option'><input type='radio' name='q55' value='C'><span><strong>C.</strong> acquiring firm acquires the assets but not the liabilities of the target firm.</span></label><label class='option'><input type='radio' name='q55' value='D'><span><strong>D.</strong> stockholders of the target firm have little, if any, say as to whether or not the merger occurs.</span></label><label class='option'><input type='radio' name='q55' value='E'><span><strong>E.</strong> target firm always continues to exist as a subsidiary of the acquiring firm.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='D' id='q56'>
+          <div class='q-meta'>Question 56 • Original #16</div>
+          <div class='q-stem'>When a furniture manufacturer acquires a forestry firm it is making a __________ acquisition.</div>
+          <div class='options'><label class='option'><input type='radio' name='q56' value='A'><span><strong>A.</strong> horizontal</span></label><label class='option'><input type='radio' name='q56' value='B'><span><strong>B.</strong> longitudinal</span></label><label class='option'><input type='radio' name='q56' value='C'><span><strong>C.</strong> conglomerate</span></label><label class='option'><input type='radio' name='q56' value='D'><span><strong>D.</strong> vertical</span></label><label class='option'><input type='radio' name='q56' value='E'><span><strong>E.</strong> complementary resources</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='A' id='q57'>
+          <div class='q-meta'>Question 57 • Original #17</div>
+          <div class='q-stem'>Which one of the following is most likely a good candidate for an acquisition that could benefit from the use of complementary resources?</div>
+          <div class='options'><label class='option'><input type='radio' name='q57' value='A'><span><strong>A.</strong> A sports arena that is home only to an indoor hockey team</span></label><label class='option'><input type='radio' name='q57' value='B'><span><strong>B.</strong> A hotel in a busy downtown business district of a major city</span></label><label class='option'><input type='radio' name='q57' value='C'><span><strong>C.</strong> A day care center located near a major route into the main business district of a large city</span></label><label class='option'><input type='radio' name='q57' value='D'><span><strong>D.</strong> An amusement park located in a centralized Florida location</span></label><label class='option'><input type='radio' name='q57' value='E'><span><strong>E.</strong> A fast food restaurant located near a major transportation hub</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='A' id='q58'>
+          <div class='q-meta'>Question 58 • Original #18</div>
+          <div class='q-stem'>The value of a target firm to the acquiring firm is equal to the:</div>
+          <div class='options'><label class='option'><input type='radio' name='q58' value='A'><span><strong>A.</strong> value of the target firm as a separate entity plus the synergy derived from the acquisition.</span></label><label class='option'><input type='radio' name='q58' value='B'><span><strong>B.</strong> purchase cost of the target firm.</span></label><label class='option'><input type='radio' name='q58' value='C'><span><strong>C.</strong> value of the merged firm minus the value of the target firm as a separate entity.</span></label><label class='option'><input type='radio' name='q58' value='D'><span><strong>D.</strong> purchase cost plus the incremental value derived from the acquisition.</span></label><label class='option'><input type='radio' name='q58' value='E'><span><strong>E.</strong> incremental value derived from the acquisition.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='E' id='q59'>
+          <div class='q-meta'>Question 59 • Original #19</div>
+          <div class='q-stem'>The positive incremental net gain associated with the combination of two firms through a merger or acquisition is called:</div>
+          <div class='options'><label class='option'><input type='radio' name='q59' value='A'><span><strong>A.</strong> the agency conflict.</span></label><label class='option'><input type='radio' name='q59' value='B'><span><strong>B.</strong> goodwill.</span></label><label class='option'><input type='radio' name='q59' value='C'><span><strong>C.</strong> the merger cost.</span></label><label class='option'><input type='radio' name='q59' value='D'><span><strong>D.</strong> the consolidation effect.</span></label><label class='option'><input type='radio' name='q59' value='E'><span><strong>E.</strong> synergy.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q60'>
+          <div class='q-meta'>Question 60 • Original #20</div>
+          <div class='q-stem'>All the following represent potential gains from an acquisition except:</div>
+          <div class='options'><label class='option'><input type='radio' name='q60' value='A'><span><strong>A.</strong> the replacement of ineffective managers.</span></label><label class='option'><input type='radio' name='q60' value='B'><span><strong>B.</strong> lower costs per unit produced.</span></label><label class='option'><input type='radio' name='q60' value='C'><span><strong>C.</strong> an increase in production size such that diseconomies of scale are realized.</span></label><label class='option'><input type='radio' name='q60' value='D'><span><strong>D.</strong> increased asset utilization.</span></label><label class='option'><input type='radio' name='q60' value='E'><span><strong>E.</strong> spreading of overhead costs.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='A' id='q61'>
+          <div class='q-meta'>Question 61 • Original #21</div>
+          <div class='q-stem'>The shareholders of a target firm benefit the most when:</div>
+          <div class='options'><label class='option'><input type='radio' name='q61' value='A'><span><strong>A.</strong> an acquiring firm has the better management team and replaces the target firm’s managers.</span></label><label class='option'><input type='radio' name='q61' value='B'><span><strong>B.</strong> the management of the target firm is more efficient than the management of the acquiring firm which replaces them.</span></label><label class='option'><input type='radio' name='q61' value='C'><span><strong>C.</strong> the management of both the acquiring firm and the target firm are as equivalent as possible.</span></label><label class='option'><input type='radio' name='q61' value='D'><span><strong>D.</strong> their current management team is kept in place even though the managers of the acquiring firm are more suited to manage the target firm’s situation.</span></label><label class='option'><input type='radio' name='q61' value='E'><span><strong>E.</strong> their management team is technologically knowledgeable yet ineffective.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='D' id='q62'>
+          <div class='q-meta'>Question 62 • Original #22</div>
+          <div class='q-stem'>A proposed acquisition may create synergy by doing all the following except:</div>
+          <div class='options'><label class='option'><input type='radio' name='q62' value='A'><span><strong>A.</strong> increasing the market power of the combined firm.</span></label><label class='option'><input type='radio' name='q62' value='B'><span><strong>B.</strong> improving the distribution network of the acquiring firm.</span></label><label class='option'><input type='radio' name='q62' value='C'><span><strong>C.</strong> reducing the acquiring firm’s distribution costs.</span></label><label class='option'><input type='radio' name='q62' value='D'><span><strong>D.</strong> reducing the utilization of the acquiring firm’s assets.</span></label><label class='option'><input type='radio' name='q62' value='E'><span><strong>E.</strong> providing the combined firm with a strategic advantage.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='D' id='q63'>
+          <div class='q-meta'>Question 63 • Original #23</div>
+          <div class='q-stem'>The synergy created by an acquisition could result from all the following except:</div>
+          <div class='options'><label class='option'><input type='radio' name='q63' value='A'><span><strong>A.</strong> revenue enhancements.</span></label><label class='option'><input type='radio' name='q63' value='B'><span><strong>B.</strong> cost reductions.</span></label><label class='option'><input type='radio' name='q63' value='C'><span><strong>C.</strong> increased debt capacity.</span></label><label class='option'><input type='radio' name='q63' value='D'><span><strong>D.</strong> decreased cash flows.</span></label><label class='option'><input type='radio' name='q63' value='E'><span><strong>E.</strong> increased efficiency.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='B' id='q64'>
+          <div class='q-meta'>Question 64 • Original #24</div>
+          <div class='q-stem'>Assume two firms are at their maximum level of debt. How could a merger between these firms create synergy based on debt capacity?</div>
+          <div class='options'><label class='option'><input type='radio' name='q64' value='A'><span><strong>A.</strong> By increasing firm size</span></label><label class='option'><input type='radio' name='q64' value='B'><span><strong>B.</strong> By lowering risk</span></label><label class='option'><input type='radio' name='q64' value='C'><span><strong>C.</strong> By lowering taxes</span></label><label class='option'><input type='radio' name='q64' value='D'><span><strong>D.</strong> By lowering the tax shield</span></label><label class='option'><input type='radio' name='q64' value='E'><span><strong>E.</strong> They can’t.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q65'>
+          <div class='q-meta'>Question 65 • Original #25</div>
+          <div class='q-stem'>Assume a well-established firm is operating at high levels of efficiency and profitability. A group of recent college graduates recently opened a new firm in the same industry. The well- established firm might be interested in acquiring the new firm primarily to:</div>
+          <div class='options'><label class='option'><input type='radio' name='q65' value='A'><span><strong>A.</strong> reduce economies of scale.</span></label><label class='option'><input type='radio' name='q65' value='B'><span><strong>B.</strong> use the established firm’s tax losses.</span></label><label class='option'><input type='radio' name='q65' value='C'><span><strong>C.</strong> transfer technology knowledge.</span></label><label class='option'><input type='radio' name='q65' value='D'><span><strong>D.</strong> obtain the new firm’s surplus funds.</span></label><label class='option'><input type='radio' name='q65' value='E'><span><strong>E.</strong> control the production of purchased component parts.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q66'>
+          <div class='q-meta'>Question 66 • Original #26</div>
+          <div class='q-stem'>For the acquiring firm, diversification:</div>
+          <div class='options'><label class='option'><input type='radio' name='q66' value='A'><span><strong>A.</strong> will automatically produce gains.</span></label><label class='option'><input type='radio' name='q66' value='B'><span><strong>B.</strong> will reduce both risk and debt capacity.</span></label><label class='option'><input type='radio' name='q66' value='C'><span><strong>C.</strong> may or may not provide financial benefits.</span></label><label class='option'><input type='radio' name='q66' value='D'><span><strong>D.</strong> will provide risk reduction for all shareholders’ portfolios.</span></label><label class='option'><input type='radio' name='q66' value='E'><span><strong>E.</strong> may result in a risk-free firm.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='B' id='q67'>
+          <div class='q-meta'>Question 67 • Original #27</div>
+          <div class='q-stem'>Assume a merger of two levered firms produced no synergy. In this case, the:</div>
+          <div class='options'><label class='option'><input type='radio' name='q67' value='A'><span><strong>A.</strong> acquiring firm&#x27;s shareholders would neither gain nor lose any value.</span></label><label class='option'><input type='radio' name='q67' value='B'><span><strong>B.</strong> bondholders would probably benefit at shareholders&#x27; expense.</span></label><label class='option'><input type='radio' name='q67' value='C'><span><strong>C.</strong> diversification effect would only benefit the acquired firm&#x27;s shareholders.</span></label><label class='option'><input type='radio' name='q67' value='D'><span><strong>D.</strong> combined shareholders would benefit at the expense of all debt holders.</span></label><label class='option'><input type='radio' name='q67' value='E'><span><strong>E.</strong> shareholders and bondholders would fail to realize any benefits or losses.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='E' id='q68'>
+          <div class='q-meta'>Question 68 • Original #28</div>
+          <div class='q-stem'>Assume a merger of two unlevered firms produced no synergy. In this case:</div>
+          <div class='options'><label class='option'><input type='radio' name='q68' value='A'><span><strong>A.</strong> the acquiring firm’s shareholders would gain and the acquired firm&#x27;s shareholders would lose.</span></label><label class='option'><input type='radio' name='q68' value='B'><span><strong>B.</strong> the shareholders of both firms would realize equal gains.</span></label><label class='option'><input type='radio' name='q68' value='C'><span><strong>C.</strong> the diversification effect would only benefit the acquired firm’s shareholders.</span></label><label class='option'><input type='radio' name='q68' value='D'><span><strong>D.</strong> the acquired firm&#x27;s shareholders would gain at the expense of the acquiring firm&#x27;s shareholders.</span></label><label class='option'><input type='radio' name='q68' value='E'><span><strong>E.</strong> all shareholders would fail to realize any benefits.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='A' id='q69'>
+          <div class='q-meta'>Question 69 • Original #29</div>
+          <div class='q-stem'>In a merger or acquisition, a firm should be acquired if it:</div>
+          <div class='options'><label class='option'><input type='radio' name='q69' value='A'><span><strong>A.</strong> generates a positive net present value to the shareholders of the acquiring firm.</span></label><label class='option'><input type='radio' name='q69' value='B'><span><strong>B.</strong> is a firm in the same line of business in which the acquirer has expertise.</span></label><label class='option'><input type='radio' name='q69' value='C'><span><strong>C.</strong> is a firm in a totally different line of business which will diversify the firm.</span></label><label class='option'><input type='radio' name='q69' value='D'><span><strong>D.</strong> pays a large dividend which will provide a cash pass through to the acquirer.</span></label><label class='option'><input type='radio' name='q69' value='E'><span><strong>E.</strong> increases the firm’s market share.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q70'>
+          <div class='q-meta'>Question 70 • Original #30</div>
+          <div class='q-stem'>When evaluating an acquisition, an analyst should:</div>
+          <div class='options'><label class='option'><input type='radio' name='q70' value='A'><span><strong>A.</strong> concentrate on book values and ignore market values.</span></label><label class='option'><input type='radio' name='q70' value='B'><span><strong>B.</strong> focus on the total cash flows of the merged firm.</span></label><label class='option'><input type='radio' name='q70' value='C'><span><strong>C.</strong> include synergies.</span></label><label class='option'><input type='radio' name='q70' value='D'><span><strong>D.</strong> ignore any one-time acquisition fees or transaction costs.</span></label><label class='option'><input type='radio' name='q70' value='E'><span><strong>E.</strong> ignore any potential changes in management.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q71'>
+          <div class='q-meta'>Question 71 • Original #31</div>
+          <div class='q-stem'>A tender offer generally offers a price that is __________ the current market price for a __________ number of shares.</div>
+          <div class='options'><label class='option'><input type='radio' name='q71' value='A'><span><strong>A.</strong> equal to; minimum</span></label><label class='option'><input type='radio' name='q71' value='B'><span><strong>B.</strong> above; minimum</span></label><label class='option'><input type='radio' name='q71' value='C'><span><strong>C.</strong> above; maximum</span></label><label class='option'><input type='radio' name='q71' value='D'><span><strong>D.</strong> below; maximum</span></label><label class='option'><input type='radio' name='q71' value='E'><span><strong>E.</strong> equal to; maximum</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='A' id='q72'>
+          <div class='q-meta'>Question 72 • Original #32</div>
+          <div class='q-stem'>A change in the corporate charter making it more difficult for the firm to be acquired by increasing the percentage of shareholders that must approve a merger offer is called a:</div>
+          <div class='options'><label class='option'><input type='radio' name='q72' value='A'><span><strong>A.</strong> supermajority provision amendment.</span></label><label class='option'><input type='radio' name='q72' value='B'><span><strong>B.</strong> standstill agreement amendment.</span></label><label class='option'><input type='radio' name='q72' value='C'><span><strong>C.</strong> greenmail provision amendment.</span></label><label class='option'><input type='radio' name='q72' value='D'><span><strong>D.</strong> poison pill amendment.</span></label><label class='option'><input type='radio' name='q72' value='E'><span><strong>E.</strong> white knight provision amendment.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q73'>
+          <div class='q-meta'>Question 73 • Original #33</div>
+          <div class='q-stem'>A classified board is:</div>
+          <div class='options'><label class='option'><input type='radio' name='q73' value='A'><span><strong>A.</strong> a communication network that identifies firms that are willing to be acquired.</span></label><label class='option'><input type='radio' name='q73' value='B'><span><strong>B.</strong> the inclusion of a supermajority provision to prevent a small number of directors from exerting total control over the board’s decisions.</span></label><label class='option'><input type='radio' name='q73' value='C'><span><strong>C.</strong> a board on which only a portion of the directors are elected in any one year.</span></label><label class='option'><input type='radio' name='q73' value='D'><span><strong>D.</strong> a communication network that distributes resumes for potential board candidates.</span></label><label class='option'><input type='radio' name='q73' value='E'><span><strong>E.</strong> a listing of criteria that a firm is seeking for a targeted purchase.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='B' id='q74'>
+          <div class='q-meta'>Question 74 • Original #34</div>
+          <div class='q-stem'>All the following will tend to discourage a takeover except:</div>
+          <div class='options'><label class='option'><input type='radio' name='q74' value='A'><span><strong>A.</strong> a supermajority provision.</span></label><label class='option'><input type='radio' name='q74' value='B'><span><strong>B.</strong> the hoarding of cash.</span></label><label class='option'><input type='radio' name='q74' value='C'><span><strong>C.</strong> an exclusionary self-tender offer.</span></label><label class='option'><input type='radio' name='q74' value='D'><span><strong>D.</strong> a leveraged recapitalization.</span></label><label class='option'><input type='radio' name='q74' value='E'><span><strong>E.</strong> the divestiture of key assets.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q75'>
+          <div class='q-meta'>Question 75 • Original #35</div>
+          <div class='q-stem'>Which one of the following statements is correct?</div>
+          <div class='options'><label class='option'><input type='radio' name='q75' value='A'><span><strong>A.</strong> If an acquisition is made with cash, then the cost of that acquisition is dependent upon the acquisition gains.</span></label><label class='option'><input type='radio' name='q75' value='B'><span><strong>B.</strong> Acquisitions made by exchanging shares of stock are normally taxable transactions.</span></label><label class='option'><input type='radio' name='q75' value='C'><span><strong>C.</strong> Shareholders of the acquired firm must immediately realize capital gains/losses in a cash acquisition.</span></label><label class='option'><input type='radio' name='q75' value='D'><span><strong>D.</strong> Shareholders of the acquired firm are generally indifferent between a cash or a stock transaction.</span></label><label class='option'><input type='radio' name='q75' value='E'><span><strong>E.</strong> Acquisitions based on legitimate business purposes are not taxable transactions regardless of the means of financing used.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='D' id='q76'>
+          <div class='q-meta'>Question 76 • Original #36</div>
+          <div class='q-stem'>A going-private transaction in which a large percentage of the money used to buy the outstanding stock is borrowed is called a:</div>
+          <div class='options'><label class='option'><input type='radio' name='q76' value='A'><span><strong>A.</strong> tender offer.</span></label><label class='option'><input type='radio' name='q76' value='B'><span><strong>B.</strong> proxy contest.</span></label><label class='option'><input type='radio' name='q76' value='C'><span><strong>C.</strong> merger.</span></label><label class='option'><input type='radio' name='q76' value='D'><span><strong>D.</strong> leveraged buyout.</span></label><label class='option'><input type='radio' name='q76' value='E'><span><strong>E.</strong> consolidation.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='B' id='q77'>
+          <div class='q-meta'>Question 77 • Original #37</div>
+          <div class='q-stem'>The sale of stock in a wholly owned subsidiary via an initial public offering is called a:</div>
+          <div class='options'><label class='option'><input type='radio' name='q77' value='A'><span><strong>A.</strong> split-up.</span></label><label class='option'><input type='radio' name='q77' value='B'><span><strong>B.</strong> carve-out.</span></label><label class='option'><input type='radio' name='q77' value='C'><span><strong>C.</strong> counter-tender offer.</span></label><label class='option'><input type='radio' name='q77' value='D'><span><strong>D.</strong> white knight gift.</span></label><label class='option'><input type='radio' name='q77' value='E'><span><strong>E.</strong> spin-off.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='E' id='q78'>
+          <div class='q-meta'>Question 78 • Original #38</div>
+          <div class='q-stem'>Which one of the following events is least associated with takeovers?</div>
+          <div class='options'><label class='option'><input type='radio' name='q78' value='A'><span><strong>A.</strong> Leveraged buyouts</span></label><label class='option'><input type='radio' name='q78' value='B'><span><strong>B.</strong> Management buyouts</span></label><label class='option'><input type='radio' name='q78' value='C'><span><strong>C.</strong> Proxy contests</span></label><label class='option'><input type='radio' name='q78' value='D'><span><strong>D.</strong> Acquisition of assets</span></label><label class='option'><input type='radio' name='q78' value='E'><span><strong>E.</strong> Spin-offs</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='A' id='q79'>
+          <div class='q-meta'>Question 79 • Original #39</div>
+          <div class='q-stem'>Which one of the following statements is correct?</div>
+          <div class='options'><label class='option'><input type='radio' name='q79' value='A'><span><strong>A.</strong> A carve-out generates cash for the parent firm.</span></label><label class='option'><input type='radio' name='q79' value='B'><span><strong>B.</strong> A split-up frequently follows a spin-off.</span></label><label class='option'><input type='radio' name='q79' value='C'><span><strong>C.</strong> A carve-out is a specific type of acquisition.</span></label><label class='option'><input type='radio' name='q79' value='D'><span><strong>D.</strong> A spin-off involves an initial public offering.</span></label><label class='option'><input type='radio' name='q79' value='E'><span><strong>E.</strong> A divestiture means that the original firm ceases to exist.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        <div class='section-header'><h2>Test Bank – Meeting (6) - Business Failure and Financial</h2><p>34 questions</p></div>
+        <div class='question-card' data-correct='C' id='q80'>
+          <div class='q-meta'>Question 80 • Original #1</div>
+          <div class='q-stem'>Which one of the following circumstances is the best indication that a firm is experiencing financial distress?</div>
+          <div class='options'><label class='option'><input type='radio' name='q80' value='A'><span><strong>A.</strong> Some of the firm&#x27;s cash customers begin to charge their purchases.</span></label><label class='option'><input type='radio' name='q80' value='B'><span><strong>B.</strong> The market value of the firm&#x27;s stock declines by 10 percent in line with the market.</span></label><label class='option'><input type='radio' name='q80' value='C'><span><strong>C.</strong> The firm&#x27;s operating cash flow is repeatedly insufficient to pay current obligations.</span></label><label class='option'><input type='radio' name='q80' value='D'><span><strong>D.</strong> The firm&#x27;s cash distributions are eliminated and replaced with stock repurchases.</span></label><label class='option'><input type='radio' name='q80' value='E'><span><strong>E.</strong> The firm&#x27;s accounts payable turnover rate increases.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q81'>
+          <div class='q-meta'>Question 81 • Original #2</div>
+          <div class='q-stem'>Insolvency can be defined as:</div>
+          <div class='options'><label class='option'><input type='radio' name='q81' value='A'><span><strong>A.</strong> not having cash.</span></label><label class='option'><input type='radio' name='q81' value='B'><span><strong>B.</strong> having less cash than the firm needs for one year.</span></label><label class='option'><input type='radio' name='q81' value='C'><span><strong>C.</strong> an inability to pay one’s debts.</span></label><label class='option'><input type='radio' name='q81' value='D'><span><strong>D.</strong> an inability to increase one’s debts.</span></label><label class='option'><input type='radio' name='q81' value='E'><span><strong>E.</strong> the present value of payments being less than assets.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='B' id='q82'>
+          <div class='q-meta'>Question 82 • Original #3</div>
+          <div class='q-stem'>Stock-based insolvency is a(n):</div>
+          <div class='options'><label class='option'><input type='radio' name='q82' value='A'><span><strong>A.</strong> income statement measurement.</span></label><label class='option'><input type='radio' name='q82' value='B'><span><strong>B.</strong> balance sheet measurement.</span></label><label class='option'><input type='radio' name='q82' value='C'><span><strong>C.</strong> book value measurement only.</span></label><label class='option'><input type='radio' name='q82' value='D'><span><strong>D.</strong> both an income statement measurement and a book value measurement.</span></label><label class='option'><input type='radio' name='q82' value='E'><span><strong>E.</strong> both a balance sheet and a book value measurement.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='E' id='q83'>
+          <div class='q-meta'>Question 83 • Original #4</div>
+          <div class='q-stem'>Flow-based insolvency is defined as a(n):</div>
+          <div class='options'><label class='option'><input type='radio' name='q83' value='A'><span><strong>A.</strong> balance sheet measurement.</span></label><label class='option'><input type='radio' name='q83' value='B'><span><strong>B.</strong> negative equity position.</span></label><label class='option'><input type='radio' name='q83' value='C'><span><strong>C.</strong> negative cash flow in any one period.</span></label><label class='option'><input type='radio' name='q83' value='D'><span><strong>D.</strong> negative net profit for the year.</span></label><label class='option'><input type='radio' name='q83' value='E'><span><strong>E.</strong> insufficient operating cash flow to meet current obligations.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q84'>
+          <div class='q-meta'>Question 84 • Original #5</div>
+          <div class='q-stem'>Periods of financial distress are most associated with:</div>
+          <div class='options'><label class='option'><input type='radio' name='q84' value='A'><span><strong>A.</strong> continued increases in earnings.</span></label><label class='option'><input type='radio' name='q84' value='B'><span><strong>B.</strong> steady growth.</span></label><label class='option'><input type='radio' name='q84' value='C'><span><strong>C.</strong> dividend reductions.</span></label><label class='option'><input type='radio' name='q84' value='D'><span><strong>D.</strong> increasing growth rates.</span></label><label class='option'><input type='radio' name='q84' value='E'><span><strong>E.</strong> decreasing production costs.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='E' id='q85'>
+          <div class='q-meta'>Question 85 • Original #6</div>
+          <div class='q-stem'>A firm has several options available to it in times of financial distress. The firm may:</div>
+          <div class='options'><label class='option'><input type='radio' name='q85' value='A'><span><strong>A.</strong> reduce capital and R &amp; D spending.</span></label><label class='option'><input type='radio' name='q85' value='B'><span><strong>B.</strong> raise new funds by selling securities or major assets.</span></label><label class='option'><input type='radio' name='q85' value='C'><span><strong>C.</strong> file for bankruptcy.</span></label><label class='option'><input type='radio' name='q85' value='D'><span><strong>D.</strong> negotiate with lenders.</span></label><label class='option'><input type='radio' name='q85' value='E'><span><strong>E.</strong> take any or all of the other actions.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='A' id='q86'>
+          <div class='q-meta'>Question 86 • Original #7</div>
+          <div class='q-stem'>Rather than failing, many firms can actually benefit from financial distress by:</div>
+          <div class='options'><label class='option'><input type='radio' name='q86' value='A'><span><strong>A.</strong> re-evaluating their core operations and restructuring their assets.</span></label><label class='option'><input type='radio' name='q86' value='B'><span><strong>B.</strong> selectively ceasing payment on some of their outstanding debts.</span></label><label class='option'><input type='radio' name='q86' value='C'><span><strong>C.</strong> filing for Chapter 7 bankruptcy.</span></label><label class='option'><input type='radio' name='q86' value='D'><span><strong>D.</strong> liquidating.</span></label><label class='option'><input type='radio' name='q86' value='E'><span><strong>E.</strong> increasing their debt load.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='E' id='q87'>
+          <div class='q-meta'>Question 87 • Original #8</div>
+          <div class='q-stem'>Firms are least likely to deal with financial distress by:</div>
+          <div class='options'><label class='option'><input type='radio' name='q87' value='A'><span><strong>A.</strong> selling major assets.</span></label><label class='option'><input type='radio' name='q87' value='B'><span><strong>B.</strong> merging with another firm.</span></label><label class='option'><input type='radio' name='q87' value='C'><span><strong>C.</strong> issuing new securities.</span></label><label class='option'><input type='radio' name='q87' value='D'><span><strong>D.</strong> exchanging debt for equity.</span></label><label class='option'><input type='radio' name='q87' value='E'><span><strong>E.</strong> acquiring a competitor.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='D' id='q88'>
+          <div class='q-meta'>Question 88 • Original #9</div>
+          <div class='q-stem'>Financial distress is least likely to lead to:</div>
+          <div class='options'><label class='option'><input type='radio' name='q88' value='A'><span><strong>A.</strong> asset restructuring.</span></label><label class='option'><input type='radio' name='q88' value='B'><span><strong>B.</strong> financial restructuring.</span></label><label class='option'><input type='radio' name='q88' value='C'><span><strong>C.</strong> liquidation.</span></label><label class='option'><input type='radio' name='q88' value='D'><span><strong>D.</strong> increasing dividends.</span></label><label class='option'><input type='radio' name='q88' value='E'><span><strong>E.</strong> issuing new shares.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='B' id='q89'>
+          <div class='q-meta'>Question 89 • Original #10</div>
+          <div class='q-stem'>A Chapter 7 bankruptcy involves all of the following except:</div>
+          <div class='options'><label class='option'><input type='radio' name='q89' value='A'><span><strong>A.</strong> filing a petition in federal court.</span></label><label class='option'><input type='radio' name='q89' value='B'><span><strong>B.</strong> issuing new equity securities to current shareholders.</span></label><label class='option'><input type='radio' name='q89' value='C'><span><strong>C.</strong> the appointing of a bankruptcy trustee.</span></label><label class='option'><input type='radio' name='q89' value='D'><span><strong>D.</strong> administration costs.</span></label><label class='option'><input type='radio' name='q89' value='E'><span><strong>E.</strong> distribution of liquidation proceeds.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q90'>
+          <div class='q-meta'>Question 90 • Original #11</div>
+          <div class='q-stem'>APR, as it relates to the liquidation of a firm, means the rules of:</div>
+          <div class='options'><label class='option'><input type='radio' name='q90' value='A'><span><strong>A.</strong> absolute profitability.</span></label><label class='option'><input type='radio' name='q90' value='B'><span><strong>B.</strong> arbitration priority.</span></label><label class='option'><input type='radio' name='q90' value='C'><span><strong>C.</strong> absolute priority.</span></label><label class='option'><input type='radio' name='q90' value='D'><span><strong>D.</strong> arbitration profitability.</span></label><label class='option'><input type='radio' name='q90' value='E'><span><strong>E.</strong> automatic profitability.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q91'>
+          <div class='q-meta'>Question 91 • Original #12</div>
+          <div class='q-stem'>The difference between liquidation and reorganization is that a:</div>
+          <div class='options'><label class='option'><input type='radio' name='q91' value='A'><span><strong>A.</strong> reorganization terminates all operations of the firm, while a liquidation only terminates non-profitable operations.</span></label><label class='option'><input type='radio' name='q91' value='B'><span><strong>B.</strong> liquidation terminates all operations immediately, while a reorganization terminates operations over two, or more years.</span></label><label class='option'><input type='radio' name='q91' value='C'><span><strong>C.</strong> liquidation terminates all operations and a reorganization maintains the option of the firm as a going concern.</span></label><label class='option'><input type='radio' name='q91' value='D'><span><strong>D.</strong> liquidation deals with net working capital, while a reorganization deals with long- term liabilities.</span></label><label class='option'><input type='radio' name='q91' value='E'><span><strong>E.</strong> liquidation must occur outside of bankruptcy, while a reorganization involves the bankruptcy process.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='A' id='q92'>
+          <div class='q-meta'>Question 92 • Original #13</div>
+          <div class='q-stem'>A firm in financial distress that reorganizes through the bankruptcy process:</div>
+          <div class='options'><label class='option'><input type='radio' name='q92' value='A'><span><strong>A.</strong> will continue to operate as a going concern throughout the entire process.</span></label><label class='option'><input type='radio' name='q92' value='B'><span><strong>B.</strong> must have the reorganization plan approved by only its primary creditor.</span></label><label class='option'><input type='radio' name='q92' value='C'><span><strong>C.</strong> cannot issue new securities to either creditors or shareholders.</span></label><label class='option'><input type='radio' name='q92' value='D'><span><strong>D.</strong> must file a reorganization plan within 90 days of filing the bankruptcy petition.</span></label><label class='option'><input type='radio' name='q92' value='E'><span><strong>E.</strong> must abide by the Section 363 provisions of Chapter 11.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='E' id='q93'>
+          <div class='q-meta'>Question 93 • Original #14</div>
+          <div class='q-stem'>A corporation is adjudged bankrupt under Chapter 7. Based on APR, shareholders receive payment, if funds are remaining, after:</div>
+          <div class='options'><label class='option'><input type='radio' name='q93' value='A'><span><strong>A.</strong> the bankruptcy administrator but before the creditors.</span></label><label class='option'><input type='radio' name='q93' value='B'><span><strong>B.</strong> secured creditors but before unsecured creditors.</span></label><label class='option'><input type='radio' name='q93' value='C'><span><strong>C.</strong> unsecured creditors but before the IRS.</span></label><label class='option'><input type='radio' name='q93' value='D'><span><strong>D.</strong> the employees but before the IRS.</span></label><label class='option'><input type='radio' name='q93' value='E'><span><strong>E.</strong> all other parties have been paid.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='A' id='q94'>
+          <div class='q-meta'>Question 94 • Original #15</div>
+          <div class='q-stem'>From highest to lowest, APR ranks the claims in a bankruptcy liquidation in the following order:</div>
+          <div class='options'><label class='option'><input type='radio' name='q94' value='A'><span><strong>A.</strong> administrative expenses, wages, government taxes, secured creditors, unsecured creditors, and stockholders.</span></label><label class='option'><input type='radio' name='q94' value='B'><span><strong>B.</strong> administrative expenses, wages, government taxes, stockholders, secured creditors, and unsecured creditors.</span></label><label class='option'><input type='radio' name='q94' value='C'><span><strong>C.</strong> wages, administrative expenses, secured creditors, unsecured creditors, government taxes, and stockholders.</span></label><label class='option'><input type='radio' name='q94' value='D'><span><strong>D.</strong> wages, administrative expenses, secured creditors, unsecured creditors, stockholders, and government taxes.</span></label><label class='option'><input type='radio' name='q94' value='E'><span><strong>E.</strong> government taxes, administrative expenses, wages, secured creditors, unsecured creditors, and stockholders.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='A' id='q95'>
+          <div class='q-meta'>Question 95 • Original #16</div>
+          <div class='q-stem'>Section 363 as it relates to a bankruptcy filing:</div>
+          <div class='options'><label class='option'><input type='radio' name='q95' value='A'><span><strong>A.</strong> works like an auction to speed up the bankruptcy process.</span></label><label class='option'><input type='radio' name='q95' value='B'><span><strong>B.</strong> establishes the bankruptcy judge as the assignor of all bankruptcy assets.</span></label><label class='option'><input type='radio' name='q95' value='C'><span><strong>C.</strong> permits creditors to force a firm into an involuntary bankruptcy.</span></label><label class='option'><input type='radio' name='q95' value='D'><span><strong>D.</strong> allows creditors to submit a reorganization plan.</span></label><label class='option'><input type='radio' name='q95' value='E'><span><strong>E.</strong> requires all employee wages and benefits be paid prior to creditors.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='D' id='q96'>
+          <div class='q-meta'>Question 96 • Original #17</div>
+          <div class='q-stem'>Which one of the following statements correctly identifies a condition which must be met for creditors to force a firm into involuntary bankruptcy?</div>
+          <div class='options'><label class='option'><input type='radio' name='q96' value='A'><span><strong>A.</strong> The creditors that represent 30 percent or more of the firm’s debt must agree on a plan prior to filing the involuntary petition.</span></label><label class='option'><input type='radio' name='q96' value='B'><span><strong>B.</strong> The firm must be at least 120 days delinquent in its debt payments.</span></label><label class='option'><input type='radio' name='q96' value='C'><span><strong>C.</strong> At least one-third of a firm’s known creditors must participate in the filing.</span></label><label class='option'><input type='radio' name='q96' value='D'><span><strong>D.</strong> If there are more than a dozen creditors, then at least three with claims totaling $13,475 or more must participate in the filing.</span></label><label class='option'><input type='radio' name='q96' value='E'><span><strong>E.</strong> Any individual creditor that is owed $5,000 or more can file an involuntary petition regardless of the number of total creditors.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q97'>
+          <div class='q-meta'>Question 97 • Original #18</div>
+          <div class='q-stem'>Private workouts generally:</div>
+          <div class='options'><label class='option'><input type='radio' name='q97' value='A'><span><strong>A.</strong> represent 75 percent of all financial restructurings.</span></label><label class='option'><input type='radio' name='q97' value='B'><span><strong>B.</strong> lead to lower stock price increases than formal bankruptcy reorganizations.</span></label><label class='option'><input type='radio' name='q97' value='C'><span><strong>C.</strong> exchange current financial securities for new securities.</span></label><label class='option'><input type='radio' name='q97' value='D'><span><strong>D.</strong> are more costly than formal bankruptcies.</span></label><label class='option'><input type='radio' name='q97' value='E'><span><strong>E.</strong> increase management salaries and provide employment guarantees.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='E' id='q98'>
+          <div class='q-meta'>Question 98 • Original #19</div>
+          <div class='q-stem'>Key reasons why a firm would choose a formal bankruptcy over a private workout include all the following except the:</div>
+          <div class='options'><label class='option'><input type='radio' name='q98' value='A'><span><strong>A.</strong> issuance of debtor-in-possession debt.</span></label><label class='option'><input type='radio' name='q98' value='B'><span><strong>B.</strong> tax treatment of tax loss carryforwards.</span></label><label class='option'><input type='radio' name='q98' value='C'><span><strong>C.</strong> tax treatment of debt forgiveness.</span></label><label class='option'><input type='radio' name='q98' value='D'><span><strong>D.</strong> ability to issue new debt that is senior to all prior debts.</span></label><label class='option'><input type='radio' name='q98' value='E'><span><strong>E.</strong> higher priority given to the existing stockholders.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='E' id='q99'>
+          <div class='q-meta'>Question 99 • Original #20</div>
+          <div class='q-stem'>Which one of the following circumstances is most likely to protect an individual creditor&#x27;s interests in a formal bankruptcy proceeding?</div>
+          <div class='options'><label class='option'><input type='radio' name='q99' value='A'><span><strong>A.</strong> The bankrupt firm’s financial structure may be complicated with several groups and types of creditors.</span></label><label class='option'><input type='radio' name='q99' value='B'><span><strong>B.</strong> The indirect costs of bankruptcy may result in lost revenues and poor maintenance.</span></label><label class='option'><input type='radio' name='q99' value='C'><span><strong>C.</strong> The bankruptcy administrative costs may be high due to the length and complexity of the process.</span></label><label class='option'><input type='radio' name='q99' value='D'><span><strong>D.</strong> The absolute priority rule can be violated.</span></label><label class='option'><input type='radio' name='q99' value='E'><span><strong>E.</strong> The creditor may hold liens on specific assets.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q100'>
+          <div class='q-meta'>Question 100 • Original #21</div>
+          <div class='q-stem'>Prepackaged bankruptcies:</div>
+          <div class='options'><label class='option'><input type='radio' name='q100' value='A'><span><strong>A.</strong> generally benefit only the bankrupt firm.</span></label><label class='option'><input type='radio' name='q100' value='B'><span><strong>B.</strong> require creditor approval within 7 days of filing.</span></label><label class='option'><input type='radio' name='q100' value='C'><span><strong>C.</strong> are a combination of a private workout and legal bankruptcy.</span></label><label class='option'><input type='radio' name='q100' value='D'><span><strong>D.</strong> were replaced by Section 363 provisions.</span></label><label class='option'><input type='radio' name='q100' value='E'><span><strong>E.</strong> must result in a full liquidation.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='A' id='q101'>
+          <div class='q-meta'>Question 101 • Original #22</div>
+          <div class='q-stem'>In a prepackaged bankruptcy, the firm:</div>
+          <div class='options'><label class='option'><input type='radio' name='q101' value='A'><span><strong>A.</strong> reaches an agreement with its creditors prior to filing the bankruptcy petition.</span></label><label class='option'><input type='radio' name='q101' value='B'><span><strong>B.</strong> exchanges all debt securities with equity securities.</span></label><label class='option'><input type='radio' name='q101' value='C'><span><strong>C.</strong> pays all its secured creditors and exchanges the unsecured debt securities with equity.</span></label><label class='option'><input type='radio' name='q101' value='D'><span><strong>D.</strong> must agree with the bankruptcy plan submitted to it by its creditors.</span></label><label class='option'><input type='radio' name='q101' value='E'><span><strong>E.</strong> prearranges an auction that will liquidate the firm within one month of the legal filing.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='D' id='q102'>
+          <div class='q-meta'>Question 102 • Original #23</div>
+          <div class='q-stem'>Credit scoring models are used by lenders to determine:</div>
+          <div class='options'><label class='option'><input type='radio' name='q102' value='A'><span><strong>A.</strong> the best discount to offer each customer.</span></label><label class='option'><input type='radio' name='q102' value='B'><span><strong>B.</strong> the appropriate price to charge each customer.</span></label><label class='option'><input type='radio' name='q102' value='C'><span><strong>C.</strong> the optimal debt-equity ratio for the firm.</span></label><label class='option'><input type='radio' name='q102' value='D'><span><strong>D.</strong> a borrower’s credit risk.</span></label><label class='option'><input type='radio' name='q102' value='E'><span><strong>E.</strong> the percentage of their loan that will be repaid in a bankruptcy.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q103'>
+          <div class='q-meta'>Question 103 • Original #24</div>
+          <div class='q-stem'>Altman initially developed the Z-score model for publicly traded manufacturing firms. Using financial statement data and multiple discriminant analysis, he found that:</div>
+          <div class='options'><label class='option'><input type='radio' name='q103' value='A'><span><strong>A.</strong> in actual use, a Z-score greater than 2.99 implies bankruptcy within one year.</span></label><label class='option'><input type='radio' name='q103' value='B'><span><strong>B.</strong> in actual use, a Z-score greater than 1.81 implied a 90 percent chance of bankruptcy within one year.</span></label><label class='option'><input type='radio' name='q103' value='C'><span><strong>C.</strong> in actual use, a Z-score of less than 1.81 would predict bankruptcy within one year.</span></label><label class='option'><input type='radio' name='q103' value='D'><span><strong>D.</strong> in actual use, a Z-score less than 2.99 meant nonbankruptcy within one year.</span></label><label class='option'><input type='radio' name='q103' value='E'><span><strong>E.</strong> the lower the score the lower the chance of pending bankruptcy.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='D' id='q104'>
+          <div class='q-meta'>Question 104 • Original #25</div>
+          <div class='q-stem'>The key intuition of a Z-score model like Altman’s is that:</div>
+          <div class='options'><label class='option'><input type='radio' name='q104' value='A'><span><strong>A.</strong> only publicly traded firms can be evaluated.</span></label><label class='option'><input type='radio' name='q104' value='B'><span><strong>B.</strong> one will be just as well off by guessing on default rates.</span></label><label class='option'><input type='radio' name='q104' value='C'><span><strong>C.</strong> all corporations will default at least once.</span></label><label class='option'><input type='radio' name='q104' value='D'><span><strong>D.</strong> financial profiles of bankrupt and nonbankrupt firms are very different one year prior to bankruptcy.</span></label><label class='option'><input type='radio' name='q104' value='E'><span><strong>E.</strong> privately traded firms disclose better financial information to lenders.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='B' id='q105'>
+          <div class='q-meta'>Question 105 • Original #26</div>
+          <div class='q-stem'>Altman’s revised model for private firms and nonmanufacturers predicts bankruptcy when the computed value is:</div>
+          <div class='options'><label class='option'><input type='radio' name='q105' value='A'><span><strong>A.</strong> negative.</span></label><label class='option'><input type='radio' name='q105' value='B'><span><strong>B.</strong> less than 1.23.</span></label><label class='option'><input type='radio' name='q105' value='C'><span><strong>C.</strong> greater than 1.0 and less than 1.23.</span></label><label class='option'><input type='radio' name='q105' value='D'><span><strong>D.</strong> greater than 2.50.</span></label><label class='option'><input type='radio' name='q105' value='E'><span><strong>E.</strong> greater than 2.90.</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'></div>
+        </div>
+        
+        <div class='question-card' data-correct='B' id='q106'>
+          <div class='q-meta'>Question 106 • Original #27</div>
+          <div class='q-stem'>Margo Imports is being liquidated. The firm owes $830,000 to its mortgage holder, and $128,000 to its other secured creditors. In addition, the firm owes $329,000 to its unsecured creditors. The total sum for wage and benefit payments, consumer claims, and the administrative costs of liquidation amount to $330,000. The firm owes no taxes. The building, which is mortgaged, just netted $794,000 after selling costs. The remaining assets have yielded $467,000 in net proceeds. How much will the unsecured creditors receive for each dollar they are owed?</div>
+          <div class='options'><label class='option'><input type='radio' name='q106' value='A'><span><strong>A.</strong> $.027</span></label><label class='option'><input type='radio' name='q106' value='B'><span><strong>B.</strong> $.025</span></label><label class='option'><input type='radio' name='q106' value='C'><span><strong>C.</strong> $.333</span></label><label class='option'><input type='radio' name='q106' value='D'><span><strong>D.</strong> $1.00</span></label><label class='option'><input type='radio' name='q106' value='E'><span><strong>E.</strong> $.533</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'>Unsecured mortgage = $830,000 − 794,000 Unsecured mortgage = $36,000 Funds available after expenses, wages, and consumer claims = $467,000 − 330,000 Funds available after expenses, wages, and consumer claims = $137,000 Funds available after secured claims = $137,000 − 128,000 Funds available after secured claims = $9,000 Total unsecured claims = $36,000 + 329,000 Total unsecured claims = $365,000 Percent unsecured claims paid = $9,000 ÷ $365,000 Percent unsecured claims paid = .025, or 2.5% For each $1 claim, the unsecured creditors will receive $.025.</div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q107'>
+          <div class='q-meta'>Question 107 • Original #28</div>
+          <div class='q-stem'>Espinosa Art Gallery is being liquidated. The building has been sold for a net of $840,000 but the mortgage due is $954,000. The remaining assets were sold with net proceeds of $173,000. Administrative costs, wages and benefits, and consumer claims equal $156,000. The firm also owes $61,000 in taxes. The secured claims total $53,000 and the unsecured claims are $173,000. What percentage of their total claims will the secured creditors be paid?</div>
+          <div class='options'><label class='option'><input type='radio' name='q107' value='A'><span><strong>A.</strong> 11.2%</span></label><label class='option'><input type='radio' name='q107' value='B'><span><strong>B.</strong> 8.8%</span></label><label class='option'><input type='radio' name='q107' value='C'><span><strong>C.</strong> 0%</span></label><label class='option'><input type='radio' name='q107' value='D'><span><strong>D.</strong> 41.2%</span></label><label class='option'><input type='radio' name='q107' value='E'><span><strong>E.</strong> 39.1%</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'>Funds available after expenses, wages, claims, and taxes = MAX[$173,000 − 156,000 − 61,000,0] Funds available after expenses, wages, claims, and taxes = $0 There are no funds available for either the secured or unsecured creditors.</div>
+        </div>
+        
+        <div class='question-card' data-correct='B' id='q108'>
+          <div class='q-meta'>Question 108 • Original #29</div>
+          <div class='q-stem'>Yellaratu Group is reorganizing and has presented a proposal based on a going-concern value of $3 million after reorganization costs and delinquent wages, benefits, and taxes. The proposed financial structure is $680,000 in new mortgage debt, $320,000 in subordinated debt, and $2,000,000 in new equity. Secured creditors currently have a mortgage lien for $2.5 million on the factory and the unsecured creditors’ claims total $1.3 million. How much of the new debt and equity securities should the secured creditors receive?</div>
+          <div class='options'><label class='option'><input type='radio' name='q108' value='A'><span><strong>A.</strong> $1.8 million</span></label><label class='option'><input type='radio' name='q108' value='B'><span><strong>B.</strong> $2.5 million</span></label><label class='option'><input type='radio' name='q108' value='C'><span><strong>C.</strong> $3.0 million</span></label><label class='option'><input type='radio' name='q108' value='D'><span><strong>D.</strong> $.68 million</span></label><label class='option'><input type='radio' name='q108' value='E'><span><strong>E.</strong> $3.0 million</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'>Secured creditors receive first priority so they should receive $2.5 million of the new $3 million of securities.</div>
+        </div>
+        
+        <div class='question-card' data-correct='A' id='q109'>
+          <div class='q-meta'>Question 109 • Original #30</div>
+          <div class='q-stem'>Shoe Shine has proposed a reorganization plan based on a going-concern value of $1.3 million after court costs and delinquent wages and taxes. The proposed financial structure is $400,000 in new mortgage debt, $200,000 in subordinated debt, and $700,000 in new equity. Secured creditors currently have a mortgage lien for $600,000 and the unsecured creditors are owed $950,000. What should the unsecured creditors receive if the reorganization plan is approved?</div>
+          <div class='options'><label class='option'><input type='radio' name='q109' value='A'><span><strong>A.</strong> $700,000 in equity securities</span></label><label class='option'><input type='radio' name='q109' value='B'><span><strong>B.</strong> $200,000 in subordinated debt and $700,000 in equity securities</span></label><label class='option'><input type='radio' name='q109' value='C'><span><strong>C.</strong> $950,000 in new equity securities</span></label><label class='option'><input type='radio' name='q109' value='D'><span><strong>D.</strong> 61.3 percent of the new mortgage debt, 61.3 percent of the subordinated debt, and 61.3 percent of new equity</span></label><label class='option'><input type='radio' name='q109' value='E'><span><strong>E.</strong> 82.6 percent of the subordinated debt and 82.6 percent of new equity</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'>The secured creditors should receive all the debt securities and the unsecured creditors should receive the $700,000 in equity securities.</div>
+        </div>
+        
+        <div class='question-card' data-correct='D' id='q110'>
+          <div class='q-meta'>Question 110 • Original #31</div>
+          <div class='q-stem'>Pizza Planet has an estimated going-concern value of $2.5 million. The firm’s bankruptcy reorganization plan consists of $750,000 in new mortgage debt, $250,000 in subordinated debt, and $1,500,000 in new equity. Currently the firm has a mortgage of $1,060,000, other secured debt of $90,000, and unsecured debt of $1,370,000 million. According to the APR, what will the stockholders receive if they currently have 2 million shares with a par value of $1 each?</div>
+          <div class='options'><label class='option'><input type='radio' name='q110' value='A'><span><strong>A.</strong> $1,000,000 in new equity</span></label><label class='option'><input type='radio' name='q110' value='B'><span><strong>B.</strong> $500,000 in new equity</span></label><label class='option'><input type='radio' name='q110' value='C'><span><strong>C.</strong> $500,000 in a combination of new debt and equity securities</span></label><label class='option'><input type='radio' name='q110' value='D'><span><strong>D.</strong> $0</span></label><label class='option'><input type='radio' name='q110' value='E'><span><strong>E.</strong> $400,000 in new equity</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'>Stockholder claims have the least priority in a bankruptcy. Since the debts exceed the firm’s value, there is nothing left for the current shareholders.</div>
+        </div>
+        
+        <div class='question-card' data-correct='B' id='q111'>
+          <div class='q-meta'>Question 111 • Original #32</div>
+          <div class='q-stem'>The Launchpad is being liquidated. The administrative costs of liquidation, taxes, and wage payments are expected to be $450,000. Secured creditors have a mortgage lien for $1.4 million on the real estate which was just liquidated and netted proceeds of $1.2 million. The other secured creditors have submitted claims totaling $274,000 and the unsecured submitted claims are $323,000. The remaining assets are expected to net $475,000. What payout should the unsecured creditors expect per each $1 claim?</div>
+          <div class='options'><label class='option'><input type='radio' name='q111' value='A'><span><strong>A.</strong> $.13</span></label><label class='option'><input type='radio' name='q111' value='B'><span><strong>B.</strong> $0</span></label><label class='option'><input type='radio' name='q111' value='C'><span><strong>C.</strong> $.08</span></label><label class='option'><input type='radio' name='q111' value='D'><span><strong>D.</strong> $.06</span></label><label class='option'><input type='radio' name='q111' value='E'><span><strong>E.</strong> $.02</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'>Unsecured mortgage = $1,400,000 − 1,200,000 Unsecured mortgage = $200,000 Total unsecured claims = $200,000 + 323,000 Total unsecured claims = $523,000 Net proceeds available to unsecured creditors = MAX[$475,000 − 450,000 − 274,000,0] Net proceeds available to unsecured creditors = $0</div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q112'>
+          <div class='q-meta'>Question 112 • Original #33</div>
+          <div class='q-stem'>Sunshine Products is being liquidated. The real estate has been sold and there is a remaining mortgage balance of $126,000 after applying the sale proceeds. The other assets were just auctioned off and netted $418,000 after liquidation costs, wages, and taxes. The remaining secured creditors submitted claims totaling $362,000 and the unsecured creditor claims are $211,000. The secured creditors will receive __________ per $1 claim and the unsecured creditors will receive __________ per $1 claim.</div>
+          <div class='options'><label class='option'><input type='radio' name='q112' value='A'><span><strong>A.</strong> $1; $.1309</span></label><label class='option'><input type='radio' name='q112' value='B'><span><strong>B.</strong> $.98; $0</span></label><label class='option'><input type='radio' name='q112' value='C'><span><strong>C.</strong> $1; $.1662</span></label><label class='option'><input type='radio' name='q112' value='D'><span><strong>D.</strong> $1; $.2654</span></label><label class='option'><input type='radio' name='q112' value='E'><span><strong>E.</strong> $1; $.0678</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'>Secured creditors will be paid in full so they will receive $1 for each $1 in claims. Total unsecured claims = $126,000 + 211,000 Total unsecured claims = $337,000 Proceeds available to unsecured creditors = $418,000 − 362,000 Proceeds available to unsecured creditors = $56,000 Unsecured creditors percentage = $56,000 ÷ $337,000 Unsecured creditors percentage = .1662, or $.1662 per $1 claim</div>
+        </div>
+        
+        <div class='question-card' data-correct='C' id='q113'>
+          <div class='q-meta'>Question 113 • Original #34</div>
+          <div class='q-stem'>Parade Corporation is experiencing financial distress. The estimated “going concern” value of the firm is $3.2 million. The senior debt claim is on all fixed assets. The balance sheet of the firm has current assets of $1.1 million, fixed assets of $2.9 million, senior debt of $2.2 million, and subordinated debt of $1.8 million, with the remainder allocated to stockholders’ equity. Assume the firm files for formal bankruptcy and sells the firm for the estimated “going concern” value and nets 92 percent of that amount after administrative costs, wages, and taxes are paid. What amount will be distributed to the subordinated debtholders?</div>
+          <div class='options'><label class='option'><input type='radio' name='q113' value='A'><span><strong>A.</strong> $709,000</span></label><label class='option'><input type='radio' name='q113' value='B'><span><strong>B.</strong> $721,000</span></label><label class='option'><input type='radio' name='q113' value='C'><span><strong>C.</strong> $744,000</span></label><label class='option'><input type='radio' name='q113' value='D'><span><strong>D.</strong> $811,000</span></label><label class='option'><input type='radio' name='q113' value='E'><span><strong>E.</strong> $687,000</span></label></div>
+          <div class='feedback hidden'></div>
+          <div class='explanation hidden'>Net proceeds = .92($3,200,000) Net proceeds = $2,944,000 Proceeds available to subordinated debt holders = $2,944,000 − 2,200,000 Proceeds available to subordinated debt holders = $744,000</div>
+        </div>
+        
+  <p class='footer-note'>Tip: this file works offline after download because all styling and grading logic are built into one HTML file.</p>
+</div>
+<script>
+let explanationsVisible = false;
+function submitQuiz() {
+  const cards = [...document.querySelectorAll('.question-card')];
+  let answered = 0;
+  let correct = 0;
+  cards.forEach(card => {
+    const selected = card.querySelector('input[type="radio"]:checked');
+    const feedback = card.querySelector('.feedback');
+    const explanation = card.querySelector('.explanation');
+    const right = card.dataset.correct;
+    feedback.classList.remove('hidden','correct','incorrect');
+    if (!selected) {
+      feedback.textContent = 'Not answered. Correct answer: ' + right;
+      feedback.classList.add('incorrect');
+      return;
+    }
+    answered += 1;
+    if (selected.value === right) {
+      correct += 1;
+      feedback.textContent = 'Correct. Answer: ' + right;
+      feedback.classList.add('correct');
+    } else {
+      feedback.textContent = 'Incorrect. Your answer: ' + selected.value + ' • Correct answer: ' + right;
+      feedback.classList.add('incorrect');
+    }
+    if (explanationsVisible && explanation.textContent.trim()) explanation.classList.remove('hidden');
+  });
+  const total = cards.length;
+  const pct = Math.round((correct / total) * 100);
+  document.getElementById('scorebox').innerHTML = '<strong>Score:</strong> ' + correct + '/' + total + ' (' + pct + '%)<br><span style="color:#64748b">Answered: ' + answered + '/' + total + '</span>';
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function resetQuiz() {
+  document.querySelectorAll('input[type="radio"]').forEach(el => el.checked = false);
+  document.querySelectorAll('.feedback,.explanation').forEach(el => el.classList.add('hidden'));
+  document.getElementById('scorebox').textContent = 'Not graded yet';
+}
+function toggleExplanations() {
+  explanationsVisible = !explanationsVisible;
+  document.querySelectorAll('.explanation').forEach(el => {
+    if (!el.textContent.trim()) return;
+    if (explanationsVisible) el.classList.remove('hidden');
+    else el.classList.add('hidden');
+  });
+}
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
